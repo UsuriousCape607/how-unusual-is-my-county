@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "deck_id": "congress-120-entrants",
+  "kind": "real",
+  "title": "People joining the 120th Congress",
+  "election": "2026 midterms",
+  "congress": 120,
+  "convenes": "2027-01-03",
+  "scope": "People entering the 120th Congress after the November 3, 2026 elections, in either chamber: first-time members and former members returning after a gap. People continuing directly from the 119th Congress are excluded.",
+  "include_entry_statuses": ["first-time", "returning-after-gap"],
+  "verified_through": null,
+  "records": []
+}

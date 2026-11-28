@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "deck_id": "synthetic-demo",
+  "kind": "demo",
+  "title": "Synthetic demo deck",
+  "election": "2026 midterms (practice data)",
+  "congress": 120,
+  "convenes": "2027-01-03",
+  "scope": "Twelve invented people with illustrated portraits, for trying the study and quiz flows before the verified roster is ready. None of them is a real person or a member of Congress. Their states, districts and entry statuses are placeholders, and party is left out on purpose.",
+  "include_entry_statuses": [
+    "first-time",
+    "returning-after-gap"
+  ],
+  "verified_through": null,
+  "records": [
+    {
+      "id": "demo-delphine-arbogast",
+      "full_name": "Delphine Arbogast",
+      "chamber": "Senate",
+      "state": "OH",
+      "district": null,
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-01.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-tobias-nakamura-hale",
+      "full_name": "Tobias Nakamura-Hale",
+      "chamber": "House",
+      "state": "WA",
+      "district": 3,
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-02.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-imani-castellanos",
+      "full_name": "Imani Castellanos",
+      "chamber": "House",
+      "state": "TX",
+      "district": 21,
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-03.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-reuben-faraday",
+      "full_name": "Reuben Faraday",
+      "chamber": "House",
+      "state": "PA",
+      "district": 8,
+      "entry_status": "returning-after-gap",
+      "portrait_url": "portraits/demo/demo-04.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-saoirse-lindqvist",
+      "full_name": "Saoirse Lindqvist",
+      "chamber": "Senate",
+      "state": "MN",
+      "district": null,
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-05.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-kwame-thibodeaux",
+      "full_name": "Kwame Thibodeaux",
+      "chamber": "House",
+      "state": "LA",
+      "district": 2,
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-06.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-priya-vandermeer",
+      "full_name": "Priya Vandermeer",
+      "chamber": "House",
+      "state": "NJ",
+      "district": 7,
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-07.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-ezra-whitlock",
+      "full_name": "Ezra Whitlock",
+      "chamber": "Senate",
+      "state": "MT",
+      "district": null,
+      "entry_status": "returning-after-gap",
+      "portrait_url": "portraits/demo/demo-08.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-lucia-brennan-osei",
+      "full_name": "Lucía Brennan-Osei",
+      "chamber": "House",
+      "state": "AZ",
+      "district": 6,
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-09.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-harlan-oyelaran",
+      "full_name": "Harlan Oyelaran",
+      "chamber": "House",
+      "state": "GA",
+      "district": 13,
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-10.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-mei-ling-duquesne",
+      "full_name": "Mei-Ling Duquesne",
+      "chamber": "House",
+      "state": "VT",
+      "district": "AL",
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-11.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    },
+    {
+      "id": "demo-ansel-gutierrez-moore",
+      "full_name": "Ansel Gutiérrez-Moore",
+      "chamber": "Senate",
+      "state": "CO",
+      "district": null,
+      "entry_status": "first-time",
+      "portrait_url": "portraits/demo/demo-12.svg",
+      "portrait_credit": "Illustration drawn by scripts/make-demo-portraits.mjs for this prototype",
+      "portrait_use_rights": "Original synthetic illustration of no real person; free to use in this project",
+      "sources": [
+        {
+          "title": "Invented for the synthetic demo; there is no real-world source",
+          "url": null,
+          "supports": [
+            "election",
+            "office",
+            "entry_status",
+            "portrait"
+          ],
+          "checked": null
+        }
+      ],
+      "record_status": "synthetic-demo"
+    }
+  ]
+}
