@@ -1,212 +1,1681 @@
 {
- "harriet-hageman-wy-sen": {
-  "file": "portraits/congress-120/harriet-hageman-wy-sen.jpg"
- },
- "juliana-stratton-il-sen": {
-  "file": "portraits/congress-120/juliana-stratton-il-sen.jpg"
- },
- "troy-jackson-me-sen": {
-  "file": "portraits/congress-120/troy-jackson-me-sen.jpg"
- },
- "oliver-gilbert-fl-24": {
-  "file": "portraits/congress-120/oliver-gilbert-fl-24.jpg"
- },
- "jasmine-clark-ga-13": {
-  "file": "portraits/congress-120/jasmine-clark-ga-13.jpg"
- },
- "chris-stigall-mo-06": {
-  "file": "portraits/congress-120/chris-stigall-mo-06.jpg"
- },
- "sean-mccann-mi-04": {
-  "file": "portraits/congress-120/sean-mccann-mi-04.jpg"
- },
- "eric-jones-ca-04": {
-  "file": "portraits/congress-120/eric-jones-ca-04.jpg"
- },
- "christina-bohannan-ia-01": {
-  "file": "portraits/congress-120/christina-bohannan-ia-01.jpg"
- },
- "josh-turek-ia-sen": {
-  "file": "portraits/congress-120/josh-turek-ia-sen.jpg"
- },
- "james-talarico-tx-sen": {
-  "file": "portraits/congress-120/james-talarico-tx-sen.jpg"
- },
- "dan-koh-ma-06": {
-  "file": "portraits/congress-120/dan-koh-ma-06.jpg"
- },
- "kurt-alme-mt-sen": {
-  "file": "portraits/congress-120/kurt-alme-mt-sen.jpg"
- },
- "chris-pappas-nh-sen": {
-  "file": "portraits/congress-120/chris-pappas-nh-sen.jpg"
- },
- "scott-colom-ms-sen": {
-  "file": "portraits/congress-120/scott-colom-ms-sen.jpg"
- },
- "stefany-shaheen-nh-01": {
-  "file": "portraits/congress-120/stefany-shaheen-nh-01.jpg"
- },
- "sam-forstag-mt-01": {
-  "file": "portraits/congress-120/sam-forstag-mt-01.jpg"
- },
- "ed-gallrein-ky-04": {
-  "file": "portraits/congress-120/ed-gallrein-ky-04.jpg"
- },
- "ryan-elijah-fl-07": {
-  "file": "portraits/congress-120/ryan-elijah-fl-07.jpg"
- },
- "zach-dembo-ky-06": {
-  "file": "portraits/congress-120/zach-dembo-ky-06.jpg"
- },
  "barry-moore-al-sen": {
-  "file": "portraits/congress-120/barry-moore-al-sen.jpg"
- },
- "scott-wiener-ca-11": {
-  "file": "portraits/congress-120/scott-wiener-ca-11.jpg"
- },
- "houston-gaines-ga-10": {
-  "file": "portraits/congress-120/houston-gaines-ga-10.jpg"
- },
- "pia-dandiya-fl-22": {
-  "file": "portraits/congress-120/pia-dandiya-fl-22.jpg"
- },
- "fred-wellman-mo-02": {
-  "file": "portraits/congress-120/fred-wellman-mo-02.jpg"
- },
- "amish-shah-az-01": {
-  "file": "portraits/congress-120/amish-shah-az-01.jpg"
- },
- "jeremy-moss-mi-11": {
-  "file": "portraits/congress-120/jeremy-moss-mi-11.jpg"
- },
- "roy-cooper-nc-sen": {
-  "file": "portraits/congress-120/roy-cooper-nc-sen.jpg"
- },
- "matt-little-mn-02": {
-  "file": "portraits/congress-120/matt-little-mn-02.jpg"
- },
- "andy-barr-ky-sen": {
-  "file": "portraits/congress-120/andy-barr-ky-sen.jpg"
- },
- "mark-lamb-az-05": {
-  "file": "portraits/congress-120/mark-lamb-az-05.jpg"
- },
- "joe-strada-fl-11": {
-  "file": "portraits/congress-120/joe-strada-fl-11.jpg"
- },
- "donavan-mckinney-mi-13": {
-  "file": "portraits/congress-120/donavan-mckinney-mi-13.jpg"
- },
- "hilda-solis-ca-38": {
-  "file": "portraits/congress-120/hilda-solis-ca-38.jpg"
- },
- "eileen-laubacher-co-04": {
-  "file": "portraits/congress-120/eileen-laubacher-co-04.jpg"
- },
- "abdul-el-sayed-mi-sen": {
-  "file": "portraits/congress-120/abdul-el-sayed-mi-sen.jpg"
- },
- "sarah-trone-garriott-ia-03": {
-  "file": "portraits/congress-120/sarah-trone-garriott-ia-03.jpg"
- },
- "jerry-carl-al-01": {
-  "file": "portraits/congress-120/jerry-carl-al-01.jpg"
- },
- "manny-rutinel-co-08": {
-  "file": "portraits/congress-120/manny-rutinel-co-08.jpg"
- },
- "denise-powell-ne-02": {
-  "file": "portraits/congress-120/denise-powell-ne-02.jpg"
- },
- "jacqui-irwin-ca-26": {
-  "file": "portraits/congress-120/jacqui-irwin-ca-26.jpg"
- },
- "sydney-gruters-fl-16": {
-  "file": "portraits/congress-120/sydney-gruters-fl-16.jpg"
- },
- "paul-lepage-me-02": {
-  "file": "portraits/congress-120/paul-lepage-me-02.jpg"
- },
- "j-d-ford-in-05": {
-  "file": "portraits/congress-120/j-d-ford-in-05.jpg"
- },
- "lindsay-james-ia-02": {
-  "file": "portraits/congress-120/lindsay-james-ia-02.jpg"
- },
- "la-shawn-ford-il-07": {
-  "file": "portraits/congress-120/la-shawn-ford-il-07.jpg"
- },
- "donna-miller-il-02": {
-  "file": "portraits/congress-120/donna-miller-il-02.jpg"
- },
- "daniel-biss-il-09": {
-  "file": "portraits/congress-120/daniel-biss-il-09.jpg"
- },
- "jessica-killin-co-05": {
-  "file": "portraits/congress-120/jessica-killin-co-05.jpg"
- },
- "jake-johnson-mn-01": {
-  "file": "portraits/congress-120/jake-johnson-mn-01.jpg"
- },
- "teresa-benitez-thompson-nv-02": {
-  "file": "portraits/congress-120/teresa-benitez-thompson-nv-02.jpg"
- },
- "richard-pan-ca-06": {
-  "file": "portraits/congress-120/richard-pan-ca-06.jpg"
- },
- "william-lawrence-mi-07": {
-  "file": "portraits/congress-120/william-lawrence-mi-07.jpg"
- },
- "adrian-boafo-md-05": {
-  "file": "portraits/congress-120/adrian-boafo-md-05.jpg"
- },
- "julia-letlow-la-sen": {
-  "file": "portraits/congress-120/julia-letlow-la-sen.jpg"
- },
- "peggy-flanagan-mn-sen": {
-  "file": "portraits/congress-120/peggy-flanagan-mn-sen.jpg"
- },
- "jim-kingston-ga-01": {
-  "file": "portraits/congress-120/jim-kingston-ga-01.jpg"
- },
- "chris-mcgowan-ia-04": {
-  "file": "portraits/congress-120/chris-mcgowan-ia-04.jpg"
- },
- "joanna-mendoza-az-06": {
-  "file": "portraits/congress-120/joanna-mendoza-az-06.jpg"
- },
- "melissa-bean-il-08": {
-  "file": "portraits/congress-120/melissa-bean-il-08.jpg"
- },
- "mike-mcguire-ca-01": {
-  "file": "portraits/congress-120/mike-mcguire-ca-01.jpg"
- },
- "luke-bronin-ct-01": {
-  "file": "portraits/congress-120/luke-bronin-ct-01.jpg"
- },
- "annie-andrews-sc-sen": {
-  "file": "portraits/congress-120/annie-andrews-sc-sen.jpg"
- },
- "randy-villegas-ca-22": {
-  "file": "portraits/congress-120/randy-villegas-ca-22.jpg"
- },
- "adam-hamilton-ks-sen": {
-  "file": "portraits/congress-120/adam-hamilton-ks-sen.jpg"
- },
- "john-cowan-ga-11": {
-  "file": "portraits/congress-120/john-cowan-ga-11.jpg"
- },
- "patty-garcia-il-04": {
-  "file": "portraits/congress-120/patty-garcia-il-04.jpg"
- },
- "jim-schwartzel-fl-19": {
-  "file": "portraits/congress-120/jim-schwartzel-fl-19.jpg"
- },
- "marni-von-wilpert-ca-48": {
-  "file": "portraits/congress-120/marni-von-wilpert-ca-48.jpg"
+  "file": "portraits/congress-120/barry-moore-al-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Rep._Barry_Moore_official_photo.jpg/960px-Rep._Barry_Moore_official_photo.jpg",
+  "source_size": [
+   960,
+   1187
+  ],
+  "size": [
+   560,
+   692
+  ],
+  "cropped": false
  },
  "mary-peltola-ak-sen": {
-  "file": "portraits/congress-120/mary-peltola-ak-sen.jpg"
+  "file": "portraits/congress-120/mary-peltola-ak-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Mary_Peltola_Congressional_Member_Portrait_%282%29.jpeg/960px-Mary_Peltola_Congressional_Member_Portrait_%282%29.jpeg",
+  "source_size": [
+   960,
+   1200
+  ],
+  "size": [
+   560,
+   700
+  ],
+  "cropped": false
+ },
+ "juliana-stratton-il-sen": {
+  "file": "portraits/congress-120/juliana-stratton-il-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Juliana_Stratton_2023_%28cropped%29.jpg/960px-Juliana_Stratton_2023_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1281
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "josh-turek-ia-sen": {
+  "file": "portraits/congress-120/josh-turek-ia-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Joshua_Turek.jpg/960px-Joshua_Turek.jpg",
+  "source_size": [
+   960,
+   1344
+  ],
+  "size": [
+   560,
+   784
+  ],
+  "cropped": false
+ },
+ "adam-hamilton-ks-sen": {
+  "file": "portraits/congress-120/adam-hamilton-ks-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Adam_Hamilton_at_podium_cropped.jpg/960px-Adam_Hamilton_at_podium_cropped.jpg",
+  "source_size": [
+   960,
+   1281
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "andy-barr-ky-sen": {
+  "file": "portraits/congress-120/andy-barr-ky-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Andy_Barr_116th_Congress.jpg/960px-Andy_Barr_116th_Congress.jpg",
+  "source_size": [
+   960,
+   1175
+  ],
+  "size": [
+   560,
+   685
+  ],
+  "cropped": false
+ },
+ "julia-letlow-la-sen": {
+  "file": "portraits/congress-120/julia-letlow-la-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Julia_Letlow_117th_%28cropped%29.jpg/960px-Julia_Letlow_117th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1158
+  ],
+  "size": [
+   560,
+   676
+  ],
+  "cropped": false
+ },
+ "troy-jackson-me-sen": {
+  "file": "portraits/congress-120/troy-jackson-me-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Troy_Jackson_in_the_Senate_Chamber_%28cropped%29.jpg/960px-Troy_Jackson_in_the_Senate_Chamber_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "abdul-el-sayed-mi-sen": {
+  "file": "portraits/congress-120/abdul-el-sayed-mi-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_%28cropped%29.jpg/960px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1235
+  ],
+  "size": [
+   560,
+   720
+  ],
+  "cropped": false
+ },
+ "peggy-flanagan-mn-sen": {
+  "file": "portraits/congress-120/peggy-flanagan-mn-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Peggy_Flanagan_and_Premier_Kinew_%28cropped%29.jpg/960px-Peggy_Flanagan_and_Premier_Kinew_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1281
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "scott-colom-ms-sen": {
+  "file": "portraits/congress-120/scott-colom-ms-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Scott_Colom_and_Tammy_Baldwin_%28cropped%29.jpg/960px-Scott_Colom_and_Tammy_Baldwin_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1273
+  ],
+  "size": [
+   560,
+   743
+  ],
+  "cropped": false
+ },
+ "kurt-alme-mt-sen": {
+  "file": "portraits/congress-120/kurt-alme-mt-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Kurt_G._Alme_official_photo.jpg/960px-Kurt_G._Alme_official_photo.jpg",
+  "source_size": [
+   960,
+   1201
+  ],
+  "size": [
+   560,
+   701
+  ],
+  "cropped": false
+ },
+ "chris-pappas-nh-sen": {
+  "file": "portraits/congress-120/chris-pappas-nh-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Chris_Pappas%2C_official_portrait_-_2022.jpg/960px-Chris_Pappas%2C_official_portrait_-_2022.jpg",
+  "source_size": [
+   960,
+   1200
+  ],
+  "size": [
+   560,
+   700
+  ],
+  "cropped": false
+ },
+ "roy-cooper-nc-sen": {
+  "file": "portraits/congress-120/roy-cooper-nc-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Roy_Cooper_at_Roy_Cooper_Rally_April_2026-2_%28cropped%29.jpg/960px-Roy_Cooper_at_Roy_Cooper_Rally_April_2026-2_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1278
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "annie-andrews-sc-sen": {
+  "file": "portraits/congress-120/annie-andrews-sc-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Jim_Clyburn_and_Annie_Andrews_in_November_2026_%28cropped_2%29.jpg/960px-Jim_Clyburn_and_Annie_Andrews_in_November_2026_%28cropped_2%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "james-talarico-tx-sen": {
+  "file": "portraits/congress-120/james-talarico-tx-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/James_Talarico_Press_Conference_%28cropped%29.jpg/960px-James_Talarico_Press_Conference_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1222
+  ],
+  "size": [
+   560,
+   713
+  ],
+  "cropped": false
+ },
+ "harriet-hageman-wy-sen": {
+  "file": "portraits/congress-120/harriet-hageman-wy-sen.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Official-harriet-hageman-wy00.jpg/960px-Official-harriet-hageman-wy00.jpg",
+  "source_size": [
+   960,
+   1200
+  ],
+  "size": [
+   560,
+   700
+  ],
+  "cropped": false
+ },
+ "jerry-carl-al-01": {
+  "file": "portraits/congress-120/jerry-carl-al-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Rep._Jerry_Carl_official_photo_%28cropped%29.jpg/960px-Rep._Jerry_Carl_official_photo_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1259
+  ],
+  "size": [
+   560,
+   734
+  ],
+  "cropped": false
+ },
+ "amish-shah-az-01": {
+  "file": "portraits/congress-120/amish-shah-az-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Amish_Shah_by_Gage_Skidmore_2_%28cropped%29.jpg/960px-Amish_Shah_by_Gage_Skidmore_2_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "mark-lamb-az-05": {
+  "file": "portraits/congress-120/mark-lamb-az-05.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Mark_Lamb_%2855021585032%29_%28cropped%29.jpg/960px-Mark_Lamb_%2855021585032%29_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1188
+  ],
+  "size": [
+   560,
+   693
+  ],
+  "cropped": false
+ },
+ "joanna-mendoza-az-06": {
+  "file": "portraits/congress-120/joanna-mendoza-az-06.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Arizona_Democratic_House_delegation%2C_November_2026_%28JoAnna_Mendoza_-_cropped%29.jpeg/960px-Arizona_Democratic_House_delegation%2C_November_2026_%28JoAnna_Mendoza_-_cropped%29.jpeg",
+  "source_size": [
+   960,
+   1107
+  ],
+  "size": [
+   560,
+   646
+  ],
+  "cropped": false
+ },
+ "mike-mcguire-ca-01": {
+  "file": "portraits/congress-120/mike-mcguire-ca-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CA_Sen_Mike_McGuire_%28cropped%29.jpg/960px-CA_Sen_Mike_McGuire_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1199
+  ],
+  "size": [
+   560,
+   699
+  ],
+  "cropped": false
+ },
+ "eric-jones-ca-04": {
+  "file": "portraits/congress-120/eric-jones-ca-04.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg/960px-Rep-elect_Eric_Jones%2C_New_Member_Orientation_%282026%29.jpg",
+  "source_size": [
+   960,
+   1271
+  ],
+  "size": [
+   560,
+   741
+  ],
+  "cropped": false
+ },
+ "richard-pan-ca-06": {
+  "file": "portraits/congress-120/richard-pan-ca-06.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Dr._Richard_Pan_2014_portrait.jpg/960px-Dr._Richard_Pan_2014_portrait.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "scott-wiener-ca-11": {
+  "file": "portraits/congress-120/scott-wiener-ca-11.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Scott_Wiener_Official_Biography_Portrait.jpg/960px-Scott_Wiener_Official_Biography_Portrait.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "randy-villegas-ca-22": {
+  "file": "portraits/congress-120/randy-villegas-ca-22.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Randy_Villegas_at_Vota_Palooza_in_2024_%28cropped%29.jpg/960px-Randy_Villegas_at_Vota_Palooza_in_2024_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1278
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "jacqui-irwin-ca-26": {
+  "file": "portraits/congress-120/jacqui-irwin-ca-26.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Jacqui_Irwin_%2816698067641%29_%28alt_crop%29_150302-Z-WQ610.jpg/960px-Jacqui_Irwin_%2816698067641%29_%28alt_crop%29_150302-Z-WQ610.jpg",
+  "source_size": [
+   960,
+   1200
+  ],
+  "size": [
+   560,
+   700
+  ],
+  "cropped": false
+ },
+ "angela-gonzales-torres-ca-34": null,
+ "hilda-solis-ca-38": {
+  "file": "portraits/congress-120/hilda-solis-ca-38.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Hilda_Solis%2C_2025_%28cropped%29.jpg/960px-Hilda_Solis%2C_2025_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "marni-von-wilpert-ca-48": {
+  "file": "portraits/congress-120/marni-von-wilpert-ca-48.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Marni_von_Wilpert_%28cropped%29.jpg/960px-Marni_von_Wilpert_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1142
+  ],
+  "size": [
+   560,
+   666
+  ],
+  "cropped": false
+ },
+ "melat-kiros-co-01": {
+  "file": "portraits/congress-120/melat-kiros-co-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Melat_Kiros_Portrait_%28cropped%29.jpg/960px-Melat_Kiros_Portrait_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1335
+  ],
+  "size": [
+   560,
+   779
+  ],
+  "cropped": false
+ },
+ "eileen-laubacher-co-04": {
+  "file": "portraits/congress-120/eileen-laubacher-co-04.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Eileen_H._Laubacher_%283%29_%28cropped%29.jpg/960px-Eileen_H._Laubacher_%283%29_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "jessica-killin-co-05": {
+  "file": "portraits/congress-120/jessica-killin-co-05.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Jessica_Killin_120th_%28cropped%29.jpg/960px-Jessica_Killin_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1351
+  ],
+  "size": [
+   560,
+   788
+  ],
+  "cropped": false
+ },
+ "manny-rutinel-co-08": {
+  "file": "portraits/congress-120/manny-rutinel-co-08.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Manny_Rutinel_Congressional_Portrait_%28cropped%29.jpg/960px-Manny_Rutinel_Congressional_Portrait_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "luke-bronin-ct-01": {
+  "file": "portraits/congress-120/luke-bronin-ct-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Luke_Bronin_%2842831415392%29.jpg/960px-Luke_Bronin_%2842831415392%29.jpg",
+  "source_size": [
+   960,
+   1282
+  ],
+  "size": [
+   560,
+   748
+  ],
+  "cropped": false
+ },
+ "austin-rogers-fl-02": {
+  "file": "portraits/congress-120/austin-rogers-fl-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Austin_Rogers_FL.png/960px-Austin_Rogers_FL.png",
+  "source_size": [
+   960,
+   1224
+  ],
+  "size": [
+   560,
+   714
+  ],
+  "cropped": false
+ },
+ "ryan-elijah-fl-07": {
+  "file": "portraits/congress-120/ryan-elijah-fl-07.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Ryan_elijah_120th_%28cropped%29.jpg/960px-Ryan_elijah_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1396
+  ],
+  "size": [
+   560,
+   814
+  ],
+  "cropped": false
+ },
+ "joe-strada-fl-11": {
+  "file": "portraits/congress-120/joe-strada-fl-11.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Joe_Strada_group_photo_%28cropped%29.jpg/960px-Joe_Strada_group_photo_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1323
+  ],
+  "size": [
+   560,
+   772
+  ],
+  "cropped": false
+ },
+ "sydney-gruters-fl-16": {
+  "file": "portraits/congress-120/sydney-gruters-fl-16.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Sydney_Gruters_119th-120th_Congress_Veterans_Day_tribute_%28cropped%29.jpg/960px-Sydney_Gruters_119th-120th_Congress_Veterans_Day_tribute_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   965
+  ],
+  "size": [
+   428,
+   571
+  ],
+  "cropped": true
+ },
+ "jim-schwartzel-fl-19": {
+  "file": "portraits/congress-120/jim-schwartzel-fl-19.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Jim_Schwartzel_120th_%28cropped%29.jpg/960px-Jim_Schwartzel_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1321
+  ],
+  "size": [
+   404,
+   608
+  ],
+  "cropped": true
+ },
+ "pia-dandiya-fl-22": {
+  "file": "portraits/congress-120/pia-dandiya-fl-22.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Pia_Dandiya_WHF_%28cropped%29.png/960px-Pia_Dandiya_WHF_%28cropped%29.png",
+  "source_size": [
+   960,
+   1198
+  ],
+  "size": [
+   560,
+   699
+  ],
+  "cropped": false
+ },
+ "oliver-gilbert-fl-24": {
+  "file": "portraits/congress-120/oliver-gilbert-fl-24.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/OG3_High_Res_headshot.jpg/960px-OG3_High_Res_headshot.jpg",
+  "source_size": [
+   960,
+   1440
+  ],
+  "size": [
+   560,
+   840
+  ],
+  "cropped": false
+ },
+ "jim-kingston-ga-01": {
+  "file": "portraits/congress-120/jim-kingston-ga-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jim_Kingston_120th_%28cropped%29_%28cropped%29.jpg/960px-Jim_Kingston_120th_%28cropped%29_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1433
+  ],
+  "size": [
+   560,
+   836
+  ],
+  "cropped": false
+ },
+ "houston-gaines-ga-10": {
+  "file": "portraits/congress-120/houston-gaines-ga-10.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Official_headshot_of_Houston_Gaines.jpg/960px-Official_headshot_of_Houston_Gaines.jpg",
+  "source_size": [
+   960,
+   1224
+  ],
+  "size": [
+   560,
+   714
+  ],
+  "cropped": false
+ },
+ "john-cowan-ga-11": {
+  "file": "portraits/congress-120/john-cowan-ga-11.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/John_Cowan_120th_%28cropped%29.jpg/960px-John_Cowan_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1440
+  ],
+  "size": [
+   560,
+   840
+  ],
+  "cropped": false
+ },
+ "jasmine-clark-ga-13": {
+  "file": "portraits/congress-120/jasmine-clark-ga-13.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Member_of_the_Georgia_House_of_Representatives_Jasmine_Michelle_Clark.jpg/960px-Member_of_the_Georgia_House_of_Representatives_Jasmine_Michelle_Clark.jpg",
+  "source_size": [
+   960,
+   1298
+  ],
+  "size": [
+   560,
+   757
+  ],
+  "cropped": false
+ },
+ "donna-miller-il-02": {
+  "file": "portraits/congress-120/donna-miller-il-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Cook_County_Commissioner_Donna_Miller_at_May_Day_2025.jpg/960px-Cook_County_Commissioner_Donna_Miller_at_May_Day_2025.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "patty-garcia-il-04": {
+  "file": "portraits/congress-120/patty-garcia-il-04.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Patty_Garcia_with_Alderman_Andre_Vasquez_at_Fundraiser_Cropped.jpg/960px-Patty_Garcia_with_Alderman_Andre_Vasquez_at_Fundraiser_Cropped.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "la-shawn-ford-il-07": {
+  "file": "portraits/congress-120/la-shawn-ford-il-07.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/La_Shawn_K._Ford_on_11_December_2023_-_8_%28cropped%29.jpg/960px-La_Shawn_K._Ford_on_11_December_2023_-_8_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1220
+  ],
+  "size": [
+   560,
+   712
+  ],
+  "cropped": false
+ },
+ "melissa-bean-il-08": {
+  "file": "portraits/congress-120/melissa-bean-il-08.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Melissa_Bean_Official_%28cropped%29.jpg/960px-Melissa_Bean_Official_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1277
+  ],
+  "size": [
+   560,
+   745
+  ],
+  "cropped": false
+ },
+ "daniel-biss-il-09": {
+  "file": "portraits/congress-120/daniel-biss-il-09.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Biss_2026.jpg/960px-Biss_2026.jpg",
+  "source_size": [
+   960,
+   1304
+  ],
+  "size": [
+   560,
+   761
+  ],
+  "cropped": false
+ },
+ "j-d-ford-in-05": {
+  "file": "portraits/congress-120/j-d-ford-in-05.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/JD_Ford%2C_Indy_Pride_Parade_2023_%282%29_%28cropped%29.jpg/960px-JD_Ford%2C_Indy_Pride_Parade_2023_%282%29_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1240
+  ],
+  "size": [
+   560,
+   723
+  ],
+  "cropped": false
+ },
+ "christina-bohannan-ia-01": {
+  "file": "portraits/congress-120/christina-bohannan-ia-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/ChristinaBohannan_%28cropped%29.jpg/960px-ChristinaBohannan_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1199
+  ],
+  "size": [
+   560,
+   699
+  ],
+  "cropped": false
+ },
+ "lindsay-james-ia-02": {
+  "file": "portraits/congress-120/lindsay-james-ia-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Member_of_the_Iowa_House_of_Representatives_Lindsay_James_%28cropped%29.jpg/960px-Member_of_the_Iowa_House_of_Representatives_Lindsay_James_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1278
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "sarah-trone-garriott-ia-03": {
+  "file": "portraits/congress-120/sarah-trone-garriott-ia-03.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Sarah_Trone_Garriott_2023_%28cropped_2%29.jpg/960px-Sarah_Trone_Garriott_2023_%28cropped_2%29.jpg",
+  "source_size": [
+   960,
+   1192
+  ],
+  "size": [
+   560,
+   695
+  ],
+  "cropped": false
+ },
+ "chris-mcgowan-ia-04": {
+  "file": "portraits/congress-120/chris-mcgowan-ia-04.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Chris_McGowan_120th_%28cropped%29.jpg/960px-Chris_McGowan_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1376
+  ],
+  "size": [
+   560,
+   803
+  ],
+  "cropped": false
+ },
+ "ed-gallrein-ky-04": {
+  "file": "portraits/congress-120/ed-gallrein-ky-04.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Ed_Gallrein_%2855505179851%29_%28cropped_3x4%29.jpg/960px-Ed_Gallrein_%2855505179851%29_%28cropped_3x4%29.jpg",
+  "source_size": [
+   960,
+   1277
+  ],
+  "size": [
+   560,
+   745
+  ],
+  "cropped": false
+ },
+ "zach-dembo-ky-06": {
+  "file": "portraits/congress-120/zach-dembo-ky-06.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Zach_Dembo_%28cropped%29.jpg/960px-Zach_Dembo_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1171
+  ],
+  "size": [
+   560,
+   683
+  ],
+  "cropped": false
+ },
+ "paul-lepage-me-02": {
+  "file": "portraits/congress-120/paul-lepage-me-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Paul_LePage_by_Gage_Skidmore.jpg/960px-Paul_LePage_by_Gage_Skidmore.jpg",
+  "source_size": [
+   960,
+   1304
+  ],
+  "size": [
+   560,
+   761
+  ],
+  "cropped": false
+ },
+ "adrian-boafo-md-05": {
+  "file": "portraits/congress-120/adrian-boafo-md-05.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Adrian_Boafo_Feb2023.jpg/960px-Adrian_Boafo_Feb2023.jpg",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "dan-koh-ma-06": {
+  "file": "portraits/congress-120/dan-koh-ma-06.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Daniel_Koh%2C_2026_%28cropped%29.jpg/960px-Daniel_Koh%2C_2026_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "sean-mccann-mi-04": {
+  "file": "portraits/congress-120/sean-mccann-mi-04.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/New_Democrat_members_of_Congress_from_Michigan_2026_%28McCann-cropped%29.jpeg/960px-New_Democrat_members_of_Congress_from_Michigan_2026_%28McCann-cropped%29.jpeg",
+  "source_size": [
+   960,
+   1350
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": true
+ },
+ "william-lawrence-mi-07": {
+  "file": "portraits/congress-120/william-lawrence-mi-07.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/William_Lawrence_2026_%28cropped%29.jpg/960px-William_Lawrence_2026_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "christina-hines-mi-10": {
+  "file": "portraits/congress-120/christina-hines-mi-10.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Christina_Hines_%28cropped%29.jpg/960px-Christina_Hines_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "jeremy-moss-mi-11": {
+  "file": "portraits/congress-120/jeremy-moss-mi-11.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Michigan_Senator_Jeremy_Moss_2019.jpg/960px-Michigan_Senator_Jeremy_Moss_2019.jpg",
+  "source_size": [
+   960,
+   1470
+  ],
+  "size": [
+   560,
+   858
+  ],
+  "cropped": false
+ },
+ "donavan-mckinney-mi-13": {
+  "file": "portraits/congress-120/donavan-mckinney-mi-13.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/State_Rep_Donavan_McKinney_Swearing_In_12.12.22_%2852565631658%29_%28cropped%29.jpg/960px-State_Rep_Donavan_McKinney_Swearing_In_12.12.22_%2852565631658%29_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1281
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "jake-johnson-mn-01": {
+  "file": "portraits/congress-120/jake-johnson-mn-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Jake_Johnson_MN_%28cropped%29.jpg/960px-Jake_Johnson_MN_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "matt-little-mn-02": {
+  "file": "portraits/congress-120/matt-little-mn-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/2026MattLittle_%28cropped%29.jpg/960px-2026MattLittle_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "fred-wellman-mo-02": {
+  "file": "portraits/congress-120/fred-wellman-mo-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Fred_Wellman_Congressional_Portrait_%28cropped%29.jpg/960px-Fred_Wellman_Congressional_Portrait_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "chris-stigall-mo-06": {
+  "file": "portraits/congress-120/chris-stigall-mo-06.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Chris_Stigall_2017_%28headshot%29.jpg/960px-Chris_Stigall_2017_%28headshot%29.jpg",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "sam-forstag-mt-01": {
+  "file": "portraits/congress-120/sam-forstag-mt-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sam_Forstag_2026_%28cropped%29.png/960px-Sam_Forstag_2026_%28cropped%29.png",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "denise-powell-ne-02": {
+  "file": "portraits/congress-120/denise-powell-ne-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Denise_Powell_talking_at_Campaign_Rally_%28cropped%29.jpg/960px-Denise_Powell_talking_at_Campaign_Rally_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1168
+  ],
+  "size": [
+   560,
+   681
+  ],
+  "cropped": false
+ },
+ "teresa-benitez-thompson-nv-02": {
+  "file": "portraits/congress-120/teresa-benitez-thompson-nv-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Teresa_Benitez-Thompson_%28cropped%29.jpeg/960px-Teresa_Benitez-Thompson_%28cropped%29.jpeg",
+  "source_size": [
+   960,
+   1263
+  ],
+  "size": [
+   560,
+   737
+  ],
+  "cropped": false
+ },
+ "stefany-shaheen-nh-01": {
+  "file": "portraits/congress-120/stefany-shaheen-nh-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Stefany_Shaheen%2C_2015_%28cropped%29.jpg/960px-Stefany_Shaheen%2C_2015_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1281
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "zack-mullock-nj-02": {
+  "file": "portraits/congress-120/zack-mullock-nj-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/New_Jersey_House_Democrats_Nov_2026_%28Mullock-cropped%29.jpeg/960px-New_Jersey_House_Democrats_Nov_2026_%28Mullock-cropped%29.jpeg",
+  "source_size": [
+   960,
+   1273
+  ],
+  "size": [
+   560,
+   743
+  ],
+  "cropped": false
+ },
+ "rebecca-bennett-nj-07": {
+  "file": "portraits/congress-120/rebecca-bennett-nj-07.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Rebecca_Bennett_and_Andy_Kim_Nov_2026_%28cropped1%29.jpeg/960px-Rebecca_Bennett_and_Andy_Kim_Nov_2026_%28cropped1%29.jpeg",
+  "source_size": [
+   960,
+   1292
+  ],
+  "size": [
+   560,
+   754
+  ],
+  "cropped": false
+ },
+ "adam-hamawy-nj-12": {
+  "file": "portraits/congress-120/adam-hamawy-nj-12.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/New_Jersey_House_Democrats_Nov_2026_%28Hamawy-cropped%29.jpeg/960px-New_Jersey_House_Democrats_Nov_2026_%28Hamawy-cropped%29.jpeg",
+  "source_size": [
+   960,
+   1350
+  ],
+  "size": [
+   560,
+   788
+  ],
+  "cropped": false
+ },
+ "claire-valdez-ny-07": {
+  "file": "portraits/congress-120/claire-valdez-ny-07.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Queens_Bus_Network_Redesign_Claire_Valdez_%28cropped%29.jpg/960px-Queens_Bus_Network_Redesign_Claire_Valdez_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "brad-lander-ny-10": {
+  "file": "portraits/congress-120/brad-lander-ny-10.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Brad_Lander_%28cropped%29.jpg/960px-Brad_Lander_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "micah-lasher-ny-12": {
+  "file": "portraits/congress-120/micah-lasher-ny-12.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/FWNY25%3B_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_%28cropped%29.jpg/960px-FWNY25%3B_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "darializa-avila-chevalier-ny-13": {
+  "file": "portraits/congress-120/darializa-avila-chevalier-ny-13.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg/960px-Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "cait-conley-ny-17": {
+  "file": "portraits/congress-120/cait-conley-ny-17.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Cait_Conley.jpg/960px-Cait_Conley.jpg",
+  "source_size": [
+   960,
+   1225
+  ],
+  "size": [
+   560,
+   715
+  ],
+  "cropped": false
+ },
+ "anthony-constantino-ny-21": {
+  "file": "portraits/congress-120/anthony-constantino-ny-21.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Anthony_Constantino_speaking_at_Uncle_Mario%27s_Garage_%28cropped%29.jpg/960px-Anthony_Constantino_speaking_at_Uncle_Mario%27s_Garage_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1281
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "raymond-smith-jr-nc-03": {
+  "file": "portraits/congress-120/raymond-smith-jr-nc-03.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Rep._Raymond_E._Smith_Jr.jpg/960px-Rep._Raymond_E._Smith_Jr.jpg",
+  "source_size": [
+   960,
+   1440
+  ],
+  "size": [
+   560,
+   840
+  ],
+  "cropped": false
+ },
+ "chuck-hubbard-nc-05": {
+  "file": "portraits/congress-120/chuck-hubbard-nc-05.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/NC_Democratic_House_Delegation_Nov_2026_%28Hubbard-cropped%29.jpeg/960px-NC_Democratic_House_Delegation_Nov_2026_%28Hubbard-cropped%29.jpeg",
+  "source_size": [
+   960,
+   1169
+  ],
+  "size": [
+   560,
+   682
+  ],
+  "cropped": false
+ },
+ "cyril-jefferson-nc-06": {
+  "file": "portraits/congress-120/cyril-jefferson-nc-06.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/US_Representative_Cyril_Jefferson_%28cropped%29.jpg/960px-US_Representative_Cyril_Jefferson_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "richard-ojeda-nc-09": {
+  "file": "portraits/congress-120/richard-ojeda-nc-09.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Richard_Ojeda_shirt_%28cropped%29.jpg/960px-Richard_Ojeda_shirt_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "jamie-ager-nc-11": {
+  "file": "portraits/congress-120/jamie-ager-nc-11.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/NC_Democratic_House_Delegation_Nov_2026_%28Ager-cropped%29.jpeg/960px-NC_Democratic_House_Delegation_Nov_2026_%28Ager-cropped%29.jpeg",
+  "source_size": [
+   960,
+   1334
+  ],
+  "size": [
+   560,
+   778
+  ],
+  "cropped": false
+ },
+ "paul-barringer-nc-13": {
+  "file": "portraits/congress-120/paul-barringer-nc-13.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Paul_Barringer_in_meeting_with_Deborah_Ross.png/960px-Paul_Barringer_in_meeting_with_Deborah_Ross.png",
+  "source_size": [
+   960,
+   1228
+  ],
+  "size": [
+   560,
+   716
+  ],
+  "cropped": false
+ },
+ "lakesha-womack-nc-14": {
+  "file": "portraits/congress-120/lakesha-womack-nc-14.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/NC_Democratic_House_Delegation_Nov_2026_%28Womack-cropped%29.jpeg/960px-NC_Democratic_House_Delegation_Nov_2026_%28Womack-cropped%29.jpeg",
+  "source_size": [
+   960,
+   1266
+  ],
+  "size": [
+   560,
+   738
+  ],
+  "cropped": false
+ },
+ "brian-poindexter-oh-07": {
+  "file": "portraits/congress-120/brian-poindexter-oh-07.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Brian_Poindexter_delivering_remarks_after_victory.jpg/960px-Brian_Poindexter_delivering_remarks_after_victory.jpg",
+  "source_size": [
+   960,
+   1281
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "kristina-knickerbocker-oh-10": {
+  "file": "portraits/congress-120/kristina-knickerbocker-oh-10.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kristina_Knickerbocker_Nov_2026.jpg/960px-Kristina_Knickerbocker_Nov_2026.jpg",
+  "source_size": [
+   960,
+   1334
+  ],
+  "size": [
+   560,
+   778
+  ],
+  "cropped": false
+ },
+ "don-leonard-oh-15": {
+  "file": "portraits/congress-120/don-leonard-oh-15.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Don_Leonard.png/960px-Don_Leonard.png",
+  "source_size": [
+   960,
+   1208
+  ],
+  "size": [
+   560,
+   705
+  ],
+  "cropped": false
+ },
+ "mark-tedford-ok-01": {
+  "file": "portraits/congress-120/mark-tedford-ok-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tedford_Mark_OKHouse.jpg/960px-Tedford_Mark_OKHouse.jpg",
+  "source_size": [
+   960,
+   1200
+  ],
+  "size": [
+   560,
+   700
+  ],
+  "cropped": false
+ },
+ "bob-harvie-pa-01": {
+  "file": "portraits/congress-120/bob-harvie-pa-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Pennsylvania_new_Democrat_house_members_2026_%28Harvie-cropped%29.jpeg/960px-Pennsylvania_new_Democrat_house_members_2026_%28Harvie-cropped%29.jpeg",
+  "source_size": [
+   960,
+   1368
+  ],
+  "size": [
+   560,
+   798
+  ],
+  "cropped": false
+ },
+ "chris-rabb-pa-03": {
+  "file": "portraits/congress-120/chris-rabb-pa-03.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/ChrisRabb15May2026_%28cropped%29.jpg/960px-ChrisRabb15May2026_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1282
+  ],
+  "size": [
+   560,
+   748
+  ],
+  "cropped": false
+ },
+ "bob-brooks-pa-07": {
+  "file": "portraits/congress-120/bob-brooks-pa-07.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Pennsylvania_new_Democrat_house_members_2026_%28Brooks-cropped%29.jpeg/960px-Pennsylvania_new_Democrat_house_members_2026_%28Brooks-cropped%29.jpeg",
+  "source_size": [
+   960,
+   1299
+  ],
+  "size": [
+   560,
+   758
+  ],
+  "cropped": false
+ },
+ "paige-cognetti-pa-08": {
+  "file": "portraits/congress-120/paige-cognetti-pa-08.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Paige_Cognetti_Pennsylvania_new_Democrat_house_members_2026_%28cropped%29.jpeg/960px-Paige_Cognetti_Pennsylvania_new_Democrat_house_members_2026_%28cropped%29.jpeg",
+  "source_size": [
+   960,
+   1357
+  ],
+  "size": [
+   560,
+   792
+  ],
+  "cropped": false
+ },
+ "janelle-stelson-pa-10": {
+  "file": "portraits/congress-120/janelle-stelson-pa-10.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Janelle_Stelson_Pennsylvania_new_Democrat_house_members_2026_%28cropped%29.jpeg/960px-Janelle_Stelson_Pennsylvania_new_Democrat_house_members_2026_%28cropped%29.jpeg",
+  "source_size": [
+   960,
+   1314
+  ],
+  "size": [
+   560,
+   766
+  ],
+  "cropped": false
+ },
+ "nancy-lacore-sc-01": {
+  "file": "portraits/congress-120/nancy-lacore-sc-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Nancy_Lacore_in_November_2026.jpg/960px-Nancy_Lacore_in_November_2026.jpg",
+  "source_size": [
+   960,
+   1289
+  ],
+  "size": [
+   560,
+   752
+  ],
+  "cropped": false
+ },
+ "wes-climer-sc-05": {
+  "file": "portraits/congress-120/wes-climer-sc-05.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Wes_Climer_120th_%28cropped%29.jpg/960px-Wes_Climer_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1253
+  ],
+  "size": [
+   560,
+   731
+  ],
+  "cropped": false
+ },
+ "marty-jackley-sd-al": {
+  "file": "portraits/congress-120/marty-jackley-sd-al.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/US_District_Attorney_Marty_Jackley.png/960px-US_District_Attorney_Marty_Jackley.png",
+  "source_size": [
+   960,
+   1446
+  ],
+  "size": [
+   560,
+   844
+  ],
+  "cropped": false
+ },
+ "victoria-broderick-tn-04": {
+  "file": "portraits/congress-120/victoria-broderick-tn-04.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Victoria_Broderick_%28cropped%29.jpg/960px-Victoria_Broderick_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1200
+  ],
+  "size": [
+   560,
+   700
+  ],
+  "cropped": false
+ },
+ "charlie-hatcher-tn-05": {
+  "file": "portraits/congress-120/charlie-hatcher-tn-05.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Charlie_Hatcher_120th_%28cropped%29.jpg/960px-Charlie_Hatcher_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1196
+  ],
+  "size": [
+   560,
+   698
+  ],
+  "cropped": false
+ },
+ "johnny-garrett-tn-06": {
+  "file": "portraits/congress-120/johnny-garrett-tn-06.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Johnny_Garrett_120th_%28cropped%29.jpg/960px-Johnny_Garrett_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1250
+  ],
+  "size": [
+   560,
+   729
+  ],
+  "cropped": false
+ },
+ "brent-taylor-tn-09": {
+  "file": "portraits/congress-120/brent-taylor-tn-09.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Brent_Taylor_%28Tennessee_politician%29.jpg/960px-Brent_Taylor_%28Tennessee_politician%29.jpg",
+  "source_size": [
+   960,
+   1232
+  ],
+  "size": [
+   560,
+   719
+  ],
+  "cropped": false
+ },
+ "steve-toth-tx-02": {
+  "file": "portraits/congress-120/steve-toth-tx-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/SteveToth--EagleForum--TX2Debate--GraceChurch--SpringTX--08Jan2026_%28cropped%29.jpg/960px-SteveToth--EagleForum--TX2Debate--GraceChurch--SpringTX--08Jan2026_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1283
+  ],
+  "size": [
+   560,
+   748
+  ],
+  "cropped": false
+ },
+ "jessica-steinmann-tx-08": {
+  "file": "portraits/congress-120/jessica-steinmann-tx-08.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jessica_Hart_Steinmann.png/960px-Jessica_Hart_Steinmann.png",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "leticia-gutierrez-tx-09": {
+  "file": "portraits/congress-120/leticia-gutierrez-tx-09.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Leticia_Gutierrez_%28cropped2%29.jpg/960px-Leticia_Gutierrez_%28cropped2%29.jpg",
+  "source_size": [
+   960,
+   1316
+  ],
+  "size": [
+   560,
+   768
+  ],
+  "cropped": false
+ },
+ "chris-gober-tx-10": {
+  "file": "portraits/congress-120/chris-gober-tx-10.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chris_Gober_120th_%28cropped%29.jpg/960px-Chris_Gober_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1468
+  ],
+  "size": [
+   560,
+   856
+  ],
+  "cropped": false
+ },
+ "bobby-pulido-tx-15": {
+  "file": "portraits/congress-120/bobby-pulido-tx-15.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Bobby23_%28cropped%29.jpg/960px-Bobby23_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1303
+  ],
+  "size": [
+   560,
+   760
+  ],
+  "cropped": false
+ },
+ "tom-sell-tx-19": {
+  "file": "portraits/congress-120/tom-sell-tx-19.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Tom_Sell_119th-120th_Congress_Veterans_Day_tribute_%28cropped%29.jpg/960px-Tom_Sell_119th-120th_Congress_Veterans_Day_tribute_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1076
+  ],
+  "size": [
+   460,
+   613
+  ],
+  "cropped": true
+ },
+ "mark-teixeira-tx-21": {
+  "file": "portraits/congress-120/mark-teixeira-tx-21.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mark_Teixeira_basepaths_2011_%28cropped%29.jpg/960px-Mark_Teixeira_basepaths_2011_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "trever-nehls-tx-22": {
+  "file": "portraits/congress-120/trever-nehls-tx-22.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Blackjack_Recognition_Ceremony_Trever_Nehls_%28cropped%29.jpg/960px-Blackjack_Recognition_Ceremony_Trever_Nehls_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1281
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "katy-padilla-stout-tx-23": {
+  "file": "portraits/congress-120/katy-padilla-stout-tx-23.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Katypadillastoutofficialcampaign_%28cropped%29.jpg/960px-Katypadillastoutofficialcampaign_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1278
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "frederick-haynes-iii-tx-30": {
+  "file": "portraits/congress-120/frederick-haynes-iii-tx-30.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Frederick_Haynes_-_USHR_Financial_Services_Committee_New_Members_Fair_2026_%281%29_%28cropped%29.jpeg/960px-Frederick_Haynes_-_USHR_Financial_Services_Committee_New_Members_Fair_2026_%281%29_%28cropped%29.jpeg",
+  "source_size": [
+   960,
+   1293
+  ],
+  "size": [
+   560,
+   754
+  ],
+  "cropped": false
+ },
+ "jace-yarbrough-tx-32": {
+  "file": "portraits/congress-120/jace-yarbrough-tx-32.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Joint_Base_Commander_visits_the_US_Air_Force_Honor_Guard_-_Jace_Yarbrough_%28cropped%29.jpg/960px-Joint_Base_Commander_visits_the_US_Air_Force_Honor_Guard_-_Jace_Yarbrough_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "colin-allred-tx-33": {
+  "file": "portraits/congress-120/colin-allred-tx-33.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Colin_Allred%2C_official_portrait%2C_117th_Congress_%28cropped%29.jpg/960px-Colin_Allred%2C_official_portrait%2C_117th_Congress_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1200
+  ],
+  "size": [
+   560,
+   700
+  ],
+  "cropped": false
+ },
+ "johnny-garcia-tx-35": {
+  "file": "portraits/congress-120/johnny-garcia-tx-35.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Johnny_Garcia_TX.png/960px-Johnny_Garcia_TX.png",
+  "source_size": [
+   960,
+   1188
+  ],
+  "size": [
+   560,
+   693
+  ],
+  "cropped": false
+ },
+ "jon-bonck-tx-38": {
+  "file": "portraits/congress-120/jon-bonck-tx-38.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Jon_Bonck_120th_%28cropped%29.jpg/960px-Jon_Bonck_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1037
+  ],
+  "size": [
+   560,
+   605
+  ],
+  "cropped": false
+ },
+ "ben-mcadams-ut-01": {
+  "file": "portraits/congress-120/ben-mcadams-ut-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Ben_McAdams%2C_official_portrait%2C_116th_Congress_%28cropped%29.jpg/960px-Ben_McAdams%2C_official_portrait%2C_116th_Congress_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1275
+  ],
+  "size": [
+   560,
+   744
+  ],
+  "cropped": false
+ },
+ "shannon-taylor-va-01": {
+  "file": "portraits/congress-120/shannon-taylor-va-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Shannon_Taylor_Nov_2026.jpg/960px-Shannon_Taylor_Nov_2026.jpg",
+  "source_size": [
+   960,
+   1234
+  ],
+  "size": [
+   560,
+   720
+  ],
+  "cropped": false
+ },
+ "elaine-luria-va-02": {
+  "file": "portraits/congress-120/elaine-luria-va-02.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Rep._Elaine_Luria_official_photo%2C_117th_Congress_%28cropped%29.jpg/960px-Rep._Elaine_Luria_official_photo%2C_117th_Congress_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1245
+  ],
+  "size": [
+   560,
+   726
+  ],
+  "cropped": false
+ },
+ "amanda-mckinney-wa-04": {
+  "file": "portraits/congress-120/amanda-mckinney-wa-04.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Amanda_McKinney_%2855022651563%29_%28cropped%29.jpg/960px-Amanda_McKinney_%2855022651563%29_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "mitchell-berman-wi-01": {
+  "file": "portraits/congress-120/mitchell-berman-wi-01.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Mitchell_Berman.png/960px-Mitchell_Berman.png",
+  "source_size": [
+   960,
+   1218
+  ],
+  "size": [
+   560,
+   710
+  ],
+  "cropped": false
+ },
+ "rebecca-cooke-wi-03": null,
+ "michael-alfonso-wi-07": {
+  "file": "portraits/congress-120/michael-alfonso-wi-07.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Michael_Alfonso_2025.jpg/960px-Michael_Alfonso_2025.jpg",
+  "source_size": [
+   960,
+   1279
+  ],
+  "size": [
+   560,
+   746
+  ],
+  "cropped": false
+ },
+ "chuck-gray-wy-al": {
+  "file": "portraits/congress-120/chuck-gray-wy-al.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Chuck_Gray_in_2025_%28cropped%29.jpg/960px-Chuck_Gray_in_2025_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1280
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "robert-white-dc-al": {
+  "file": "portraits/congress-120/robert-white-dc-al.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Member_of_the_Council_of_the_District_of_Columbia_Robert_C._White_Jr_%28cropped%29_%28cropped%29.jpg/960px-Member_of_the_Council_of_the_District_of_Columbia_Robert_C._White_Jr_%28cropped%29_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1281
+  ],
+  "size": [
+   560,
+   747
+  ],
+  "cropped": false
+ },
+ "alicia-limtiaco-gu-al": {
+  "file": "portraits/congress-120/alicia-limtiaco-gu-al.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Alicia_Anne_Garrido_Limtiaco.jpg/960px-Alicia_Anne_Garrido_Limtiaco.jpg",
+  "source_size": [
+   960,
+   1200
+  ],
+  "size": [
+   560,
+   700
+  ],
+  "cropped": false
+ },
+ "janelle-sarauw-vi-al": {
+  "file": "portraits/congress-120/janelle-sarauw-vi-al.jpg",
+  "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Janelle_Sarauw_120th_%28cropped%29.jpg/960px-Janelle_Sarauw_120th_%28cropped%29.jpg",
+  "source_size": [
+   960,
+   1034
+  ],
+  "size": [
+   560,
+   603
+  ],
+  "cropped": false
  }
 }

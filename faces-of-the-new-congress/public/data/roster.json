@@ -1689,10 +1689,9 @@
    "district": 1,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/melat-kiros-co-01.jpg",
+   "portrait_credit": "Andra Turner, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized for this site",
    "seat_note": "Defeated Diana DeGette (D) in a primary",
    "context_fact": "Background: Lawyer",
    "sources": [
@@ -1722,6 +1721,14 @@
      "url": "https://github.com/unitedstates/congress-legislators",
      "supports": [
       "entry_status"
+     ],
+     "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Melat Kiros Portrait (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Melat_Kiros_Portrait_(cropped).jpg",
+     "supports": [
+      "portrait"
      ],
      "checked": "2026-11-28"
     }
@@ -1957,10 +1964,9 @@
    "district": 2,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/austin-rogers-fl-02.jpg",
+   "portrait_credit": "The 850 Podcast, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); resized for this site; Commons license review pending",
    "seat_note": "Open seat, replacing Neal Dunn (R)",
    "context_fact": "Background: Attorney",
    "sources": [
@@ -1990,6 +1996,14 @@
      "url": "https://github.com/unitedstates/congress-legislators",
      "supports": [
       "entry_status"
+     ],
+     "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Austin Rogers FL.png",
+     "url": "https://commons.wikimedia.org/wiki/File:Austin_Rogers_FL.png",
+     "supports": [
+      "portrait"
      ],
      "checked": "2026-11-28"
     }
@@ -2117,7 +2131,7 @@
    "entry_status": "first-time",
    "portrait_url": "portraits/congress-120/sydney-gruters-fl-16.jpg",
    "portrait_credit": "Rep. Debbie Wasserman Schultz, via Wikimedia Commons",
-   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; cropped to the subject and resized for this site",
    "seat_note": "Open seat, replacing Vern Buchanan (R)",
    "context_fact": "Background: Executive director for the New College Foundation; State director for the U.S. Department of Agriculture",
    "sources": [
@@ -2172,7 +2186,7 @@
    "entry_status": "first-time",
    "portrait_url": "portraits/congress-120/jim-schwartzel-fl-19.jpg",
    "portrait_credit": "House Creative Services, via Wikimedia Commons",
-   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; cropped to the subject and resized for this site",
    "seat_note": "Open seat, replacing Byron Donalds (R)",
    "context_fact": "Background: President of Sun Broadcasting; Owner of WFSX-FM",
    "sources": [
@@ -3382,7 +3396,7 @@
    "entry_status": "first-time",
    "portrait_url": "portraits/congress-120/sean-mccann-mi-04.jpg",
    "portrait_credit": "Office of Sen. Elissa Slotkin, via Wikimedia Commons",
-   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; cropped to the subject and resized for this site",
    "seat_note": "Defeated Bill Huizenga (R)",
    "context_fact": "Background: Michigan Senate; Michigan House of Representatives",
    "sources": [
@@ -3490,10 +3504,9 @@
    "district": 10,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/christina-hines-mi-10.jpg",
+   "portrait_credit": "Source: Office of Representative-Elect Christina Hines, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing John James (R)",
    "context_fact": "Background: Prosecutor",
    "sources": [
@@ -3523,6 +3536,14 @@
      "url": "https://github.com/unitedstates/congress-legislators",
      "supports": [
       "entry_status"
+     ],
+     "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Christina Hines (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Christina_Hines_(cropped).jpg",
+     "supports": [
+      "portrait"
      ],
      "checked": "2026-11-28"
     }
@@ -4088,10 +4109,9 @@
    "district": 2,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/zack-mullock-nj-02.jpg",
+   "portrait_credit": "Office of Congresswoman Nellie Pou, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Jeff Van Drew (R)",
    "context_fact": "Background: Mayor of Cape May",
    "sources": [
@@ -4123,6 +4143,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:New Jersey House Democrats Nov 2026 (Mullock-cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:New_Jersey_House_Democrats_Nov_2026_(Mullock-cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4136,10 +4164,9 @@
    "district": 7,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/rebecca-bennett-nj-07.jpg",
+   "portrait_credit": "Office of Senator Andy Kim, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Thomas Kean Jr. (R)",
    "context_fact": "Background: Healthcare executive; United States Navy",
    "sources": [
@@ -4171,6 +4198,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Rebecca Bennett and Andy Kim Nov 2026 (cropped1).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:Rebecca_Bennett_and_Andy_Kim_Nov_2026_(cropped1).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4184,10 +4219,9 @@
    "district": 12,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/adam-hamawy-nj-12.jpg",
+   "portrait_credit": "Office of Congresswoman Nellie Pou, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing Bonnie Watson Coleman (D)",
    "context_fact": "Background: United States Army Medical Corps",
    "sources": [
@@ -4219,6 +4253,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:New Jersey House Democrats Nov 2026 (Hamawy-cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:New_Jersey_House_Democrats_Nov_2026_(Hamawy-cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4232,10 +4274,9 @@
    "district": 7,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/claire-valdez-ny-07.jpg",
+   "portrait_credit": "Metropolitan Transportation Authority, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); resized for this site",
    "seat_note": "Open seat, replacing Nydia Velázquez (D)",
    "context_fact": "Background: New York State Assembly",
    "sources": [
@@ -4267,6 +4308,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Queens Bus Network Redesign Claire Valdez (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Queens_Bus_Network_Redesign_Claire_Valdez_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4280,10 +4329,9 @@
    "district": 10,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/brad-lander-ny-10.jpg",
+   "portrait_credit": "Tessa Bury, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); resized for this site",
    "seat_note": "Defeated Dan Goldman (D) in a primary",
    "context_fact": "Background: New York City Comptroller; New York City Council",
    "sources": [
@@ -4315,6 +4363,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Brad Lander (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Brad_Lander_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4328,10 +4384,9 @@
    "district": 12,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/micah-lasher-ny-12.jpg",
+   "portrait_credit": "Lance Cpl. Steven Wells, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. military; resized for this site",
    "seat_note": "Open seat, replacing Jerry Nadler (D)",
    "context_fact": "Background: New York State Assembly",
    "sources": [
@@ -4363,6 +4418,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:FWNY25; U.S. Marines and Sailors hold wreath laying ceremony Micah Lasher (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:FWNY25;_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4376,10 +4439,9 @@
    "district": 13,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/darializa-avila-chevalier-ny-13.jpg",
+   "portrait_credit": "A LO CLARO and Indhira Baez, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); resized for this site; Commons license review pending",
    "seat_note": "Defeated Adriano Espaillat (D) in a primary",
    "context_fact": "Background: Community organizer",
    "sources": [
@@ -4411,6 +4473,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Darializa Avila Chevalier during interview on Secretos CEO.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4424,10 +4494,9 @@
    "district": 17,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/cait-conley-ny-17.jpg",
+   "portrait_credit": "Cybersecurity and Infrastructure Security Agency, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. federal government; resized for this site",
    "seat_note": "Defeated Mike Lawler (R)",
    "context_fact": "Background: Cybersecurity and Infrastructure Security Agency Officer",
    "sources": [
@@ -4459,6 +4528,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Cait Conley.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Cait_Conley.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4472,10 +4549,9 @@
    "district": 21,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/anthony-constantino-ny-21.jpg",
+   "portrait_credit": "Lbo828, via Wikimedia Commons",
+   "portrait_use_rights": "CC0 1.0 (public domain dedication) (https://creativecommons.org/publicdomain/zero/1.0/); resized for this site",
    "seat_note": "Open seat, replacing Elise Stefanik (R)",
    "context_fact": "Background: CEO of Sticker Mule",
    "sources": [
@@ -4507,6 +4583,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Anthony Constantino speaking at Uncle Mario's Garage (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Anthony_Constantino_speaking_at_Uncle_Mario's_Garage_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4520,10 +4604,9 @@
    "district": 3,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/raymond-smith-jr-nc-03.jpg",
+   "portrait_credit": "NC General Assembly, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: released by the author; resized for this site",
    "seat_note": "Defeated Greg Murphy (R)",
    "context_fact": "Background: North Carolina House of Representatives",
    "sources": [
@@ -4555,6 +4638,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Rep. Raymond E. Smith Jr.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Rep._Raymond_E._Smith_Jr.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4568,10 +4659,9 @@
    "district": 5,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/chuck-hubbard-nc-05.jpg",
+   "portrait_credit": "Office of Rep. Deborah Ross (D-NC), via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Virginia Foxx (R)",
    "context_fact": "Background: Newspaper reporter",
    "sources": [
@@ -4603,6 +4693,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:NC Democratic House Delegation Nov 2026 (Hubbard-cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Hubbard-cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4616,10 +4714,9 @@
    "district": 6,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/cyril-jefferson-nc-06.jpg",
+   "portrait_credit": "Ike Hayman, House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Addison McDowell (R)",
    "context_fact": "Background: Mayor of High Point",
    "sources": [
@@ -4651,6 +4748,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:US Representative Cyril Jefferson (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:US_Representative_Cyril_Jefferson_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4664,10 +4769,9 @@
    "district": 9,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/richard-ojeda-nc-09.jpg",
+   "portrait_credit": "Richard Ojeda, campaign Flickr account, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized for this site",
    "seat_note": "Defeated Richard Hudson (R)",
    "context_fact": "Background: West Virginia Senate; United States Army major",
    "sources": [
@@ -4699,6 +4803,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Richard Ojeda shirt (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Richard_Ojeda_shirt_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4712,10 +4824,9 @@
    "district": 11,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/jamie-ager-nc-11.jpg",
+   "portrait_credit": "Office of Rep. Deborah Ross (D-NC), via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Replacing Chuck Edwards (R), who withdrew after the primary",
    "context_fact": "Background: Farmer and businessman",
    "sources": [
@@ -4747,6 +4858,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:NC Democratic House Delegation Nov 2026 (Ager-cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Ager-cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4760,10 +4879,9 @@
    "district": 13,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/paul-barringer-nc-13.jpg",
+   "portrait_credit": "Rep. Deborah Ross, NC-02, in her official capacity, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. federal government; resized for this site",
    "seat_note": "Defeated Brad Knott (R)",
    "context_fact": "Background: Attorney",
    "sources": [
@@ -4795,6 +4913,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Paul Barringer in meeting with Deborah Ross.png",
+     "url": "https://commons.wikimedia.org/wiki/File:Paul_Barringer_in_meeting_with_Deborah_Ross.png",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4808,10 +4934,9 @@
    "district": 14,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/lakesha-womack-nc-14.jpg",
+   "portrait_credit": "Office of Rep. Deborah Ross (D-NC), via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Tim Moore (R)",
    "context_fact": "Background: Business consultant and minister",
    "sources": [
@@ -4843,6 +4968,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:NC Democratic House Delegation Nov 2026 (Womack-cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Womack-cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4856,10 +4989,9 @@
    "district": 7,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/brian-poindexter-oh-07.jpg",
+   "portrait_credit": "KJohnNR, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); resized for this site",
    "seat_note": "Defeated Max Miller (R)",
    "context_fact": "Background: Brook Park City Council; Union organizer and ironworker",
    "sources": [
@@ -4891,6 +5023,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Brian Poindexter delivering remarks after victory.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4904,10 +5044,9 @@
    "district": 10,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/kristina-knickerbocker-oh-10.jpg",
+   "portrait_credit": "Source: House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Mike Turner (R)",
    "context_fact": "Background: United States Air Force",
    "sources": [
@@ -4939,6 +5078,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Kristina Knickerbocker Nov 2026.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Kristina_Knickerbocker_Nov_2026.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -4952,10 +5099,9 @@
    "district": 15,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/don-leonard-oh-15.jpg",
+   "portrait_credit": "House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Mike Carey (R)",
    "context_fact": "Background: Professor",
    "sources": [
@@ -4987,6 +5133,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Don Leonard.png",
+     "url": "https://commons.wikimedia.org/wiki/File:Don_Leonard.png",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5000,10 +5154,9 @@
    "district": 1,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/mark-tedford-ok-01.jpg",
+   "portrait_credit": "State of Oklahoma’s Legislative Service Bureau, Photo Division, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: Oklahoma Legislative Service Bureau photo (Commons PD-OK-LSBPD); resized for this site",
    "seat_note": "Open seat, replacing Kevin Hern (R)",
    "context_fact": "Background: Oklahoma House of Representatives",
    "sources": [
@@ -5035,6 +5188,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Tedford Mark OKHouse.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Tedford_Mark_OKHouse.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5048,10 +5209,9 @@
    "district": 1,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/bob-harvie-pa-01.jpg",
+   "portrait_credit": "Office of Congressman Brendan Boyle, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Brian Fitzpatrick (R)",
    "context_fact": "Background: Bucks County Board of Commissioners; Educator",
    "sources": [
@@ -5083,6 +5243,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Pennsylvania new Democrat house members 2026 (Harvie-cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:Pennsylvania_new_Democrat_house_members_2026_(Harvie-cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5096,10 +5264,9 @@
    "district": 3,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/chris-rabb-pa-03.jpg",
+   "portrait_credit": "Morgan.rice.bassline.design, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); resized for this site",
    "seat_note": "Open seat, replacing Dwight Evans (D)",
    "context_fact": "Background: Pennsylvania House of Representatives",
    "sources": [
@@ -5131,6 +5298,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:ChrisRabb15May2026 (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:ChrisRabb15May2026_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5144,10 +5319,9 @@
    "district": 7,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/bob-brooks-pa-07.jpg",
+   "portrait_credit": "Office of Congressman Brendan Boyle, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Ryan Mackenzie (R)",
    "context_fact": "Background: Labor leader and firefighter",
    "sources": [
@@ -5179,6 +5353,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Pennsylvania new Democrat house members 2026 (Brooks-cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:Pennsylvania_new_Democrat_house_members_2026_(Brooks-cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5192,10 +5374,9 @@
    "district": 8,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/paige-cognetti-pa-08.jpg",
+   "portrait_credit": "Office of Congressman Brendan Boyle, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Rob Bresnahan (R)",
    "context_fact": "Background: Mayor of Scranton",
    "sources": [
@@ -5227,6 +5408,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Paige Cognetti Pennsylvania new Democrat house members 2026 (cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:Paige_Cognetti_Pennsylvania_new_Democrat_house_members_2026_(cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5240,10 +5429,9 @@
    "district": 10,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/janelle-stelson-pa-10.jpg",
+   "portrait_credit": "Office of Congressman Brendan Boyle, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Scott Perry (R)",
    "context_fact": "Background: News anchor at WGAL-TV",
    "sources": [
@@ -5275,6 +5463,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Janelle Stelson Pennsylvania new Democrat house members 2026 (cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:Janelle_Stelson_Pennsylvania_new_Democrat_house_members_2026_(cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5288,10 +5484,9 @@
    "district": 1,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/nancy-lacore-sc-01.jpg",
+   "portrait_credit": "U.S. House of Representatives, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing Nancy Mace (R)",
    "context_fact": "Background: Chief of Navy Reserve; United States Navy",
    "sources": [
@@ -5323,6 +5518,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Nancy Lacore in November 2026.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Nancy_Lacore_in_November_2026.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5336,10 +5539,9 @@
    "district": 5,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/wes-climer-sc-05.jpg",
+   "portrait_credit": "House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing Ralph Norman (R)",
    "context_fact": "Background: South Carolina Senate",
    "sources": [
@@ -5371,6 +5573,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Wes Climer 120th (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Wes_Climer_120th_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5384,10 +5594,9 @@
    "district": "AL",
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/marty-jackley-sd-al.jpg",
+   "portrait_credit": "US District of South Dakota, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. federal government; resized for this site",
    "seat_note": "Open seat, replacing Dusty Johnson (R)",
    "context_fact": "Background: Attorney General of South Dakota; U.S. Attorney for the District of South Dakota",
    "sources": [
@@ -5419,6 +5628,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:US District Attorney Marty Jackley.png",
+     "url": "https://commons.wikimedia.org/wiki/File:US_District_Attorney_Marty_Jackley.png",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5432,10 +5649,9 @@
    "district": 4,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/victoria-broderick-tn-04.jpg",
+   "portrait_credit": "House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Scott DesJarlais (R)",
    "context_fact": "Background: Tennessee Democratic Party Executive Committee; County chair of Lincoln County",
    "sources": [
@@ -5467,6 +5683,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Victoria Broderick (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Victoria_Broderick_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5480,10 +5704,9 @@
    "district": 5,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/charlie-hatcher-tn-05.jpg",
+   "portrait_credit": "House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Andy Ogles (R) in a primary",
    "context_fact": "Background: Agriculture commissioner of Tennessee; Farmer",
    "sources": [
@@ -5515,6 +5738,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Charlie Hatcher 120th (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Charlie_Hatcher_120th_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5528,10 +5759,9 @@
    "district": 6,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/johnny-garrett-tn-06.jpg",
+   "portrait_credit": "House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing John Rose (R)",
    "context_fact": "Background: Tennessee House of Representatives",
    "sources": [
@@ -5563,6 +5793,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Johnny Garrett 120th (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Johnny_Garrett_120th_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5576,10 +5814,9 @@
    "district": 9,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/brent-taylor-tn-09.jpg",
+   "portrait_credit": "GatewayPolitics, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized for this site",
    "seat_note": "Open seat, replacing Steve Cohen (D)",
    "context_fact": "Background: Tennessee Senate; Memphis City Council",
    "sources": [
@@ -5611,6 +5848,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Brent Taylor (Tennessee politician).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Brent_Taylor_(Tennessee_politician).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5624,10 +5869,9 @@
    "district": 2,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/steve-toth-tx-02.jpg",
+   "portrait_credit": "LiwenAristodemos, via Wikimedia Commons",
+   "portrait_use_rights": "CC0 1.0 (public domain dedication) (https://creativecommons.org/publicdomain/zero/1.0/); resized for this site",
    "seat_note": "Defeated Dan Crenshaw (R) in a primary",
    "context_fact": "Background: Texas House of Representatives",
    "sources": [
@@ -5659,6 +5903,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:SteveToth--EagleForum--TX2Debate--GraceChurch--SpringTX--08Jan2026 (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:SteveToth--EagleForum--TX2Debate--GraceChurch--SpringTX--08Jan2026_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5672,10 +5924,9 @@
    "district": 8,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/jessica-steinmann-tx-08.jpg",
+   "portrait_credit": "America First Policy Institute, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); resized for this site; Commons license review pending",
    "seat_note": "Open seat, replacing Morgan Luttrell (R)",
    "context_fact": "Background: General counsel for the America First Policy Institute; U.S. Department of Justice Office of Victims of Crime",
    "sources": [
@@ -5707,6 +5958,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Jessica Hart Steinmann.png",
+     "url": "https://commons.wikimedia.org/wiki/File:Jessica_Hart_Steinmann.png",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5720,10 +5979,9 @@
    "district": 9,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/leticia-gutierrez-tx-09.jpg",
+   "portrait_credit": "Mecpapctb, via Wikimedia Commons",
+   "portrait_use_rights": "CC0 1.0 (public domain dedication) (https://creativecommons.org/publicdomain/zero/1.0/); resized for this site",
    "seat_note": "Open seat, replacing Al Green (D), who was redistricted",
    "context_fact": "Background: Community outreach organizer for Air Alliance Houston",
    "sources": [
@@ -5755,6 +6013,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Leticia Gutierrez (cropped2).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Leticia_Gutierrez_(cropped2).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5768,10 +6034,9 @@
    "district": 10,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/chris-gober-tx-10.jpg",
+   "portrait_credit": "House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing Michael McCaul (R)",
    "context_fact": "Background: Lawyer for America PAC; National Republican Senatorial Committee; Republican National Committee",
    "sources": [
@@ -5803,6 +6068,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Chris Gober 120th (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Chris_Gober_120th_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5816,10 +6089,9 @@
    "district": 15,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/bobby-pulido-tx-15.jpg",
+   "portrait_credit": "Mezquitic, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized for this site",
    "seat_note": "Defeated Monica De La Cruz (R)",
    "context_fact": "Background: Tejano musician and actor",
    "sources": [
@@ -5851,6 +6123,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Bobby23 (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Bobby23_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5864,10 +6144,9 @@
    "district": 19,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/tom-sell-tx-19.jpg",
+   "portrait_credit": "Rep. Debbie Wasserman Schultz, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; cropped to the subject and resized for this site",
    "seat_note": "Open seat, replacing Jodey Arrington (R)",
    "context_fact": "Background: Businessman and attorney; Deputy staff director to the U.S. States House Committee on Agriculture",
    "sources": [
@@ -5899,6 +6178,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Tom Sell 119th-120th Congress Veterans Day tribute (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Tom_Sell_119th-120th_Congress_Veterans_Day_tribute_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5912,10 +6199,9 @@
    "district": 21,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/mark-teixeira-tx-21.jpg",
+   "portrait_credit": "Keith Allison, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); resized for this site",
    "seat_note": "Open seat, replacing Chip Roy (R)",
    "context_fact": "Background: Major League Baseball first baseman",
    "sources": [
@@ -5947,6 +6233,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Mark Teixeira basepaths 2011 (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Mark_Teixeira_basepaths_2011_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -5960,10 +6254,9 @@
    "district": 22,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/trever-nehls-tx-22.jpg",
+   "portrait_credit": "Spc. Dakota Vanidestine, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. military; resized for this site",
    "seat_note": "Open seat, replacing Troy Nehls (R)",
    "context_fact": "Background: Fort Bend County constable; United States Army Reserve",
    "sources": [
@@ -5995,6 +6288,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Blackjack Recognition Ceremony Trever Nehls (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Blackjack_Recognition_Ceremony_Trever_Nehls_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6008,10 +6309,9 @@
    "district": 23,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/katy-padilla-stout-tx-23.jpg",
+   "portrait_credit": "KatyPadillaStoutPress, via Wikimedia Commons",
+   "portrait_use_rights": "CC0 1.0 (public domain dedication) (https://creativecommons.org/publicdomain/zero/1.0/); resized for this site",
    "seat_note": "Open seat, replacing Tony Gonzales (R)",
    "context_fact": "Background: Educator and attorney",
    "sources": [
@@ -6043,6 +6343,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Katypadillastoutofficialcampaign (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Katypadillastoutofficialcampaign_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6056,10 +6364,9 @@
    "district": 30,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/frederick-haynes-iii-tx-30.jpg",
+   "portrait_credit": "United States House of Representatives Financial Services Committee, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing Jasmine Crockett (D), who was redistricted",
    "context_fact": "Background: Pastor; Former president and CEO of Rainbow/PUSH",
    "sources": [
@@ -6091,6 +6398,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Frederick Haynes - USHR Financial Services Committee New Members Fair 2026 (1) (cropped).jpeg",
+     "url": "https://commons.wikimedia.org/wiki/File:Frederick_Haynes_-_USHR_Financial_Services_Committee_New_Members_Fair_2026_(1)_(cropped).jpeg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6104,10 +6419,9 @@
    "district": 32,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/jace-yarbrough-tx-32.jpg",
+   "portrait_credit": "Lt.Cmdr. Jim Remington, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. military; resized for this site",
    "seat_note": "Open seat, replacing Julie Johnson (D), who was redistricted",
    "context_fact": "Background: Attorney; United States Air Force",
    "sources": [
@@ -6139,6 +6453,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Joint Base Commander visits the US Air Force Honor Guard - Jace Yarbrough (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Joint_Base_Commander_visits_the_US_Air_Force_Honor_Guard_-_Jace_Yarbrough_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6152,10 +6474,9 @@
    "district": 33,
    "party": "Democratic",
    "entry_status": "returning-after-gap",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/colin-allred-tx-33.jpg",
+   "portrait_credit": "Ike Hayman, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing Marc Veasey (D)",
    "context_fact": "Background: U.S. House; Civil rights lawyer; Professional football player",
    "sources": [
@@ -6187,6 +6508,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Colin Allred, official portrait, 117th Congress (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Colin_Allred,_official_portrait,_117th_Congress_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6200,10 +6529,9 @@
    "district": 35,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/johnny-garcia-tx-35.jpg",
+   "portrait_credit": "The Contrarian, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); resized for this site; Commons license review pending",
    "seat_note": "Open seat, replacing Greg Casar (D), who was redistricted",
    "context_fact": "Background: Bexar County Sheriff's Department",
    "sources": [
@@ -6235,6 +6563,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Johnny Garcia TX.png",
+     "url": "https://commons.wikimedia.org/wiki/File:Johnny_Garcia_TX.png",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6248,10 +6584,9 @@
    "district": 38,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/jon-bonck-tx-38.jpg",
+   "portrait_credit": "House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing Wesley Hunt (R)",
    "context_fact": "Background: Mortgage broker and deacon",
    "sources": [
@@ -6283,6 +6618,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Jon Bonck 120th (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Jon_Bonck_120th_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6296,10 +6639,9 @@
    "district": 1,
    "party": "Democratic",
    "entry_status": "returning-after-gap",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/ben-mcadams-ut-01.jpg",
+   "portrait_credit": "United States Congress, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. federal government; resized for this site",
    "seat_note": "Open seat, replacing Blake Moore (R), who was redistricted",
    "context_fact": "Background: U.S. House; Mayor of Salt Lake County; Utah State Senate",
    "sources": [
@@ -6331,6 +6673,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Ben McAdams, official portrait, 116th Congress (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Ben_McAdams,_official_portrait,_116th_Congress_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6344,10 +6694,9 @@
    "district": 1,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/shannon-taylor-va-01.jpg",
+   "portrait_credit": "Nate Payne, House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Rob Wittman (R)",
    "context_fact": "Background: Commonwealth's Attorney for Henrico County",
    "sources": [
@@ -6379,6 +6728,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Shannon Taylor Nov 2026.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Shannon_Taylor_Nov_2026.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6392,10 +6749,9 @@
    "district": 2,
    "party": "Democratic",
    "entry_status": "returning-after-gap",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/elaine-luria-va-02.jpg",
+   "portrait_credit": "U.S. House of Representatives, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Jen Kiggans (R)",
    "context_fact": "Background: U.S. House; United States Navy",
    "sources": [
@@ -6427,6 +6783,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Rep. Elaine Luria official photo, 117th Congress (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Rep._Elaine_Luria_official_photo,_117th_Congress_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6440,10 +6804,9 @@
    "district": 4,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/amanda-mckinney-wa-04.jpg",
+   "portrait_credit": "Gage Skidmore from Surprise, AZ, United States of America, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized for this site",
    "seat_note": "Open seat, replacing Dan Newhouse (R)",
    "context_fact": "Background: Yakima County commissioner",
    "sources": [
@@ -6475,6 +6838,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Amanda McKinney (55022651563) (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Amanda_McKinney_(55022651563)_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6488,10 +6859,9 @@
    "district": 1,
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/mitchell-berman-wi-01.jpg",
+   "portrait_credit": "House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Defeated Bryan Steil (R)",
    "context_fact": "Background: Registered nurse for the U.S. Department of Veterans Affairs",
    "sources": [
@@ -6521,6 +6891,14 @@
      "url": "https://github.com/unitedstates/congress-legislators",
      "supports": [
       "entry_status"
+     ],
+     "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Mitchell Berman.png",
+     "url": "https://commons.wikimedia.org/wiki/File:Mitchell_Berman.png",
+     "supports": [
+      "portrait"
      ],
      "checked": "2026-11-28"
     }
@@ -6584,10 +6962,9 @@
    "district": 7,
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/michael-alfonso-wi-07.jpg",
+   "portrait_credit": "Gage Skidmore from Surprise, AZ, United States of America, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); resized for this site",
    "seat_note": "Open seat, replacing Tom Tiffany (R)",
    "context_fact": "Background: Accountant",
    "sources": [
@@ -6619,6 +6996,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Michael Alfonso 2025.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Michael_Alfonso_2025.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6632,10 +7017,9 @@
    "district": "AL",
    "party": "Republican",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/chuck-gray-wy-al.jpg",
+   "portrait_credit": "Gage Skidmore, via Wikimedia Commons",
+   "portrait_use_rights": "CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); resized for this site",
    "seat_note": "Open seat, replacing Harriet Hageman (R)",
    "context_fact": "Background: Secretary of State of Wyoming",
    "sources": [
@@ -6667,6 +7051,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Chuck Gray in 2025 (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Chuck_Gray_in_2025_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6680,10 +7072,9 @@
    "district": "AL",
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/robert-white-dc-al.jpg",
+   "portrait_credit": "Source: dccouncil.gov, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: District of Columbia government work (Commons PD-DCGov); resized for this site",
    "seat_note": "Open seat, replacing Eleanor Holmes Norton (D)",
    "context_fact": "Background: Council of the District of Columbia; Lawyer",
    "sources": [
@@ -6715,6 +7106,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Member of the Council of the District of Columbia Robert C. White Jr (cropped) (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Member_of_the_Council_of_the_District_of_Columbia_Robert_C._White_Jr_(cropped)_(cropped).jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6728,10 +7127,9 @@
    "district": "AL",
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/alicia-limtiaco-gu-al.jpg",
+   "portrait_credit": "U.S. Dept. of Justice, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. federal government; resized for this site",
    "seat_note": "Defeated James Moylan (R)",
    "context_fact": "Background: U.S. Attorney for Guam and the Northern Mariana Islands; Attorney General of Guam",
    "sources": [
@@ -6763,6 +7161,14 @@
       "entry_status"
      ],
      "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Alicia Anne Garrido Limtiaco.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Alicia_Anne_Garrido_Limtiaco.jpg",
+     "supports": [
+      "portrait"
+     ],
+     "checked": "2026-11-28"
     }
    ],
    "record_status": "called",
@@ -6776,10 +7182,9 @@
    "district": "AL",
    "party": "Democratic",
    "entry_status": "first-time",
-   "portrait_url": null,
-   "portrait_credit": null,
-   "portrait_use_rights": null,
-   "portrait_missing_reason": "download failed",
+   "portrait_url": "portraits/congress-120/janelle-sarauw-vi-al.jpg",
+   "portrait_credit": "House Creative Services, via Wikimedia Commons",
+   "portrait_use_rights": "Public domain: work of the U.S. Congress; resized for this site",
    "seat_note": "Open seat, replacing Stacey Plaskett (D)",
    "context_fact": "Background: Legislature of the Virgin Islands; Educator",
    "sources": [
@@ -6809,6 +7214,14 @@
      "url": "https://github.com/unitedstates/congress-legislators",
      "supports": [
       "entry_status"
+     ],
+     "checked": "2026-11-28"
+    },
+    {
+     "title": "Wikimedia Commons: File:Janelle Sarauw 120th (cropped).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Janelle_Sarauw_120th_(cropped).jpg",
+     "supports": [
+      "portrait"
      ],
      "checked": "2026-11-28"
     }

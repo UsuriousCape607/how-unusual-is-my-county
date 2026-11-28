@@ -18,7 +18,9 @@ def rec_id(r):
 # (left, top, right, bottom). Only for public-domain files; the record's use-rights line says it was cropped.
 CROPS = {
     "sydney-gruters-fl-16": (0.268, 0.124, 0.714, 0.716),
-    "jim-schwartzel-fl-19": (0.25, 0.065, 0.634, 0.437),
+    "jim-schwartzel-fl-19": (0.24, 0.07, 0.66, 0.53),
+    "tom-sell-tx-19": (0.31, 0.17, 0.79, 0.74),
+    "sean-mccann-mi-04": (0.08, 0.04, 0.86, 0.78),
 }
 
 result = {}
