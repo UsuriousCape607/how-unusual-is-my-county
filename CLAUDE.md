@@ -7,6 +7,7 @@ The full build spec lives outside the repo; this file and METHODOLOGY.md capture
 
 **Separate project in this repo:** `faces-of-the-new-congress/` (Faces of the New Congress study tool) has its own
 package.json, build, tests and `CLAUDE.md`; nothing below applies to it, and the county pipeline/workflow ignore it.
+Since 2026-11-28 it lives in its own repository, UsuriousCape607/faces-of-the-new-congress (history carried over); develop there.
 
 ## Architecture
 `scripts/download_data.py → prepare_counties.py → prepare_income.py → process_facilities.py → calculate_peers.py → export_web.py → validate_data.py`
