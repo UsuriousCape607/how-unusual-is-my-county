@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Person } from "../types";
+import type { QuizDirection } from "../lib/filters";
 import type { Progress } from "../lib/useProgress";
 import { isCorrect, scoreQuiz, type Answer, type Quiz } from "../lib/quiz";
 import { plural } from "../lib/format";
@@ -12,6 +13,7 @@ import RecordChip from "./RecordChip";
 export interface QuizSession {
   activeIds: string[];
   label: string;
+  direction: QuizDirection;
   quiz: Quiz;
   index: number;
   answers: (Answer | undefined)[];
@@ -134,33 +136,69 @@ export default function QuizView({ session, people, progress, onChange, onRetry,
   const chosen = answer && !("skipped" in answer) ? answer : null;
   const skipped = !!answer && "skipped" in answer;
   const portraitMissing = unavailable === index;
+  const nameMode = session.direction === "name";
 
   return (
     <section className="quiz" aria-labelledby="quiz-q">
       <div className="view-head">
-        <p className="view-title">Quick quiz <span className="muted">· {session.label}</span></p>
+        <p className="view-title">Quick quiz <span className="muted">· {nameMode ? "name → face" : "face → name"} · {session.label}</span></p>
         <p className="counter" aria-hidden="true">Question {index + 1} of {total}</p>
       </div>
       <div className="progress" aria-hidden="true"><span style={{ width: `${((index + (answer ? 1 : 0)) / total) * 100}%` }} /></div>
 
-      <article className="card">
-        <div className="card-portrait">
-          <div className="chip-row"><RecordChip person={person} /></div>
-          <Portrait key={`${index}-${person.id}`} url={person.portrait_url} position={person.portrait_position} alt={`Portrait for question ${index + 1} of ${total}`}
-            onUnavailable={() => setUnavailable(index)} />
-        </div>
+      <article className={`card ${nameMode ? "name-mode" : ""}`}>
+        {nameMode ? (
+          <div className="name-prompt">
+            <div className="chip-row"><RecordChip person={person} /></div>
+            <h2 id="quiz-q" className="prompt-q view-focus" ref={headingRef} tabIndex={-1}>
+              <span className="sr-only">Question {index + 1} of {total}. </span>
+              <span className="prompt-lead">Which one is</span> {person.full_name}?
+            </h2>
+            <p className="muted small">Pick the face. Names of all four appear after you answer.</p>
+          </div>
+        ) : (
+          <div className="card-portrait">
+            <div className="chip-row"><RecordChip person={person} /></div>
+            <Portrait key={`${index}-${person.id}`} url={person.portrait_url} position={person.portrait_position} alt={`Portrait for question ${index + 1} of ${total}`}
+              onUnavailable={() => setUnavailable(index)} />
+          </div>
+        )}
 
         <div className="card-answer">
-          <h2 id="quiz-q" className="prompt-q view-focus" ref={headingRef} tabIndex={-1}>
-            <span className="sr-only">Question {index + 1} of {total}. </span>Who is this?
-          </h2>
+          {!nameMode && (
+            <h2 id="quiz-q" className="prompt-q view-focus" ref={headingRef} tabIndex={-1}>
+              <span className="sr-only">Question {index + 1} of {total}. </span>Who is this?
+            </h2>
+          )}
           {quiz.smallDeck && <p className="note small">Practice fixture: this deck has only {plural(quiz.choicesPerQuestion, "person", "people")}, so every question lists all of them.</p>}
 
           {portraitMissing && !answer ? (
             <div className="note">
-              <p>This portrait didn’t load, so this question can’t be asked fairly.</p>
+              <p>{nameMode ? "A portrait in this question didn’t load" : "This portrait didn’t load"}, so this question can’t be asked fairly.</p>
               <button className="btn" onClick={skip}>Skip question</button>
             </div>
+          ) : !skipped && nameMode ? (
+            <ol className="face-choices" aria-label="Choose a face">
+              {q.choiceIds.map((id, i) => {
+                const p = people.get(id);
+                if (!p) return null;
+                const isAnswer = id === q.personId;
+                const picked = chosen?.chosenId === id;
+                const state = !chosen ? "" : isAnswer ? "is-correct" : picked ? "is-wrong" : "is-dim";
+                return (
+                  <li key={id}>
+                    <button className={`face-choice ${state}`} data-id={id} onClick={() => choose(id)} disabled={!!answer}
+                      aria-label={chosen ? `${p.full_name}${isAnswer ? ", correct answer" : picked ? ", your answer" : ""}` : `Face ${i + 1}`}>
+                      <span className="choice-num" aria-hidden="true">{i + 1}</span>
+                      <Portrait key={`${index}-${id}`} url={p.portrait_url} position={p.portrait_position} alt="" size="tile" onUnavailable={() => setUnavailable(index)} />
+                      {chosen && <span className="face-choice-name">{p.full_name}</span>}
+                      {chosen && isAnswer && <span className="choice-tag"><Icon name="check" size={14} /> Correct answer</span>}
+                      {chosen && picked && !isAnswer && <span className="choice-tag"><Icon name="x" size={14} /> Your answer</span>}
+                    </button>
+                  </li>
+                );
+              })}
+            </ol>
           ) : !skipped && (
             <ol className="choices" aria-label="Choose a name">
               {q.choiceIds.map((id, i) => {

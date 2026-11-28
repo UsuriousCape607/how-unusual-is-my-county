@@ -210,6 +210,28 @@ try {
   check("…with the missed person", (await page.textContent(".person-name")).trim() === missedName);
   check("quiz alt text was non-revealing", /question 1 of/i.test(qAlt), qAlt);
 
+  // Name → face direction: a name, four unlabeled faces, names shown only after answering.
+  const byId = new Map(demo.records.map((r) => [r.id, r]));
+  await page.goto(`${BASE}#demo`);
+  await page.waitForSelector(".summary");
+  await page.click(".mini-seg label:has-text('Name → face')");
+  check("quiz button reflects the chosen direction", (await page.textContent(".start-actions .btn:not(.btn-primary)")).includes("name → face"));
+  await page.click(".start-actions .btn:not(.btn-primary)");
+  await page.waitForSelector(".face-choice img");
+  const ids = await page.locator(".face-choice").evaluateAll((els) => els.map((e) => e.dataset.id));
+  const heading = await page.textContent("#quiz-q");
+  const target = ids.map((id) => byId.get(id)).find((r) => heading.includes(r.full_name));
+  check("name → face shows four faces and exactly one matching name", ids.length === 4 && !!target, heading.trim());
+  const labels = await page.locator(".face-choice").evaluateAll((els) => els.map((e) => e.getAttribute("aria-label") + " " + e.textContent));
+  check("face choices don't reveal names before answering", ids.every((id) => !labels.some((l) => l.includes(byId.get(id).full_name))));
+  await page.screenshot({ path: `${SHOTS}/quiz-name-to-face.png` });
+  await page.click(`.face-choice[data-id="${target.id}"]`);
+  await page.waitForSelector(".feedback.ok");
+  check("picking the right face shows Correct and reveals all four names", (await page.locator(".face-choice-name").count()) === 4);
+  await page.goto(`${BASE}#demo`);
+  await page.waitForSelector(".summary");
+  await page.click(".mini-seg label:has-text('Face → name')");
+
   // Choice order is shuffled per session (several fresh quizzes on the same deck).
   const orders = new Set([firstOrder.join()]);
   for (let k = 0; k < 4; k++) {
@@ -313,6 +335,14 @@ try {
   const box = await mp.$eval(".prompt .btn-primary", (el) => el.getBoundingClientRect().bottom);
   check("375×700: Show answer is visible with the portrait", box <= 700, `bottom at ${Math.round(box)}px`);
   await mp.screenshot({ path: `${SHOTS}/phone-study.png` });
+  await mp.goto(`${BASE}#congress-study`);
+  await mp.waitForSelector(".card img");
+  await mp.waitForTimeout(400);
+  const realBox = await mp.$eval(".prompt .btn-primary", (el) => el.getBoundingClientRect().bottom);
+  check("375×700, real deck: Show answer is visible with the portrait", realBox <= 700, `bottom at ${Math.round(realBox)}px`);
+  await mp.screenshot({ path: `${SHOTS}/phone-real-study.png` });
+  await mp.goto(`${BASE}#demo-study`);
+  await mp.waitForSelector(".card img");
   await mp.tap(".prompt .btn-primary");
   await mp.waitForSelector(".person-name");
   check("tap reveals the answer", true);

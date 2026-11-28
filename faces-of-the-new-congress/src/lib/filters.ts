@@ -11,8 +11,11 @@ export interface Filters {
   includeSwitch: boolean;
   /** Study only: leave out cards already marked “I know this”. */
   skipKnown: boolean;
+  /** Quiz direction: show a face and pick the name (default), or show a name and pick the face. */
+  quizDirection: QuizDirection;
 }
-export const NO_FILTERS: Filters = { view: "all", state: "", party: "", includeSwitch: false, skipKnown: false };
+export type QuizDirection = "face" | "name";
+export const NO_FILTERS: Filters = { view: "all", state: "", party: "", includeSwitch: false, skipKnown: false, quizDirection: "face" };
 
 /** The people the deck covers with the current scope choice (before chamber/state/party/review filters). */
 export const inScope = (people: readonly Person[], f: Pick<Filters, "includeSwitch">): Person[] =>

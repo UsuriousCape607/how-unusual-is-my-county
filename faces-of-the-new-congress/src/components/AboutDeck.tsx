@@ -1,5 +1,20 @@
 import type { LoadedDeck } from "../types";
-import { ENTRY_LABEL, formatDate, plural } from "../lib/format";
+import { formatDate, plural } from "../lib/format";
+
+const GROUP: Record<"first-time" | "returning-after-gap" | "chamber-switch", [string, string]> = {
+  "first-time": ["first-time member", "first-time members"],
+  "returning-after-gap": ["former member returning after a gap", "former members returning after a gap"],
+  "chamber-switch": ["House member moving to the Senate (opt-in)", "House members moving to the Senate (opt-in)"],
+};
+
+/** "no portrait (permission pending on Commons)" → a short reason for readers. */
+function portraitReason(reasons: string[]): string {
+  const r = reasons.join(" ");
+  if (/permission pending/.test(r)) return "photo permission still pending";
+  if (/no license/.test(r)) return "no reusable license on the available photo";
+  if (/download failed/.test(r)) return "photo not downloaded yet";
+  return "no usable portrait yet";
+}
 
 /** Scope, cutoff and trust rules for the loaded deck. Records that failed checks are listed by ID only. */
 export default function AboutDeck({ deck }: { deck: LoadedDeck }) {
@@ -21,7 +36,7 @@ export default function AboutDeck({ deck }: { deck: LoadedDeck }) {
           <dt>In this deck</dt>
           <dd>
             {plural(people.length, "person", "people")}
-            {counts.length > 0 && <> ({counts.map(([s, n]) => `${n} ${ENTRY_LABEL[s].toLowerCase()}`).join("; ")})</>}
+            {counts.length > 0 && <> ({counts.map(([s, n]) => `${n} ${GROUP[s][n === 1 ? 0 : 1]}`).join("; ")})</>}
           </dd>
           <dt>{demo ? "Data" : called ? "Status" : "Roster verified through"}</dt>
           <dd>
@@ -44,9 +59,12 @@ export default function AboutDeck({ deck }: { deck: LoadedDeck }) {
             )}
             {noPortrait.length > 0 && (
               <>
-                <p className="small">Elected, but no portrait we may reuse was found yet, so there is no card to practise with:</p>
+                <p className="small">Elected, but no card yet because there is no usable portrait:</p>
                 <ul className="small">
-                  {noPortrait.map((h) => <li key={h.id}><strong>{h.person!.full_name}</strong> — {h.person!.seat}{h.person!.party ? `, ${h.person!.party}` : ""}</li>)}
+                  {noPortrait.map((h) => (
+                    <li key={h.id}><strong>{h.person!.full_name}</strong> — {h.person!.seat}{h.person!.party ? `, ${h.person!.party}` : ""}{" "}
+                      <span className="muted">({portraitReason(h.reasons)})</span></li>
+                  ))}
                 </ul>
               </>
             )}

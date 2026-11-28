@@ -11,7 +11,7 @@ January 3, 2027). A separate **synthetic demo** with invented people is still th
 
 | Study card | Browse all faces | Phone |
 | --- | --- | --- |
-| ![A real study card with the answer shown](docs/screenshots/real-card.png) | ![Grid of new members' faces](docs/screenshots/real-browse.png) | ![Study card on a phone](docs/screenshots/phone-study.png) |
+| ![A real study card with the answer shown](docs/screenshots/real-card.png) | ![Grid of new members' faces](docs/screenshots/real-browse.png) | ![Study card on a phone](docs/screenshots/phone-real-study.png) |
 
 ## Run it
 
@@ -51,7 +51,8 @@ npm run build && npm run test:e2e   # browser checks of the brief's acceptance c
   first-time or returning, party, who they replaced or defeated, and a short background line. A quiet **Sources** panel has
   the race-call report, the pinned Wikipedia revision, the prior-service source and the portrait's license. **I know this** /
   **Review again** toggles; keys ←/→, Space/Enter, K, R.
-- **Quick quiz:** portrait → name, 10 questions, four names each. Wrong options come from the same chamber first (senators
+- **Quick quiz:** portrait → name by default, or **name → face** (“Which one is …?” with four faces, names revealed after
+  answering). 10 questions, four choices each. Wrong options come from the same chamber first (senators
   against senators). Order and positions are shuffled each session, and answers are checked by record ID. Then **Correct** /
   **Not quite** with the right answer, misses go to Review again, and a results page offers **Review missed cards** / **Try again**.
 - **Browse all faces:** a grid sorted by last name. **Hide names** turns it into a quick self-test.

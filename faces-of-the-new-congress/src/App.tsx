@@ -68,7 +68,7 @@ export default function App() {
     if (!deck) return;
     const active = ids.map((id) => people.get(id)).filter((p): p is Person => !!p);
     const q = buildQuiz(active, inScope(deck.people, filters[kind]));
-    setQuiz({ deck: kind, activeIds: ids, label: label ?? filterLabel(filters[kind]), quiz: q, index: 0, answers: [], finished: false });
+    setQuiz({ deck: kind, activeIds: ids, label: label ?? filterLabel(filters[kind]), direction: filters[kind].quizDirection, quiz: q, index: 0, answers: [], finished: false });
     navigate({ deck: kind, view: "quiz" });
   }, [deck, people, kind, filters, navigate]);
 
@@ -84,7 +84,7 @@ export default function App() {
     if (route.view === "quiz" && (!quiz || quiz.deck !== kind)) {
       if (!active.length) return navigate({ deck: kind, view: "home" });
       const q = buildQuiz(deck.people.filter((p) => active.includes(p.id)), inScope(deck.people, filters[kind]));
-      setQuiz({ deck: kind, activeIds: active, label: filterLabel(filters[kind]), quiz: q, index: 0, answers: [], finished: false });
+      setQuiz({ deck: kind, activeIds: active, label: filterLabel(filters[kind]), direction: filters[kind].quizDirection, quiz: q, index: 0, answers: [], finished: false });
     }
   }, [deck, route, kind, study, quiz, filters, prog.status, navigate]);
 

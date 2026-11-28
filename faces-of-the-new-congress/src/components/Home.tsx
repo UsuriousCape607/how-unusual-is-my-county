@@ -73,7 +73,7 @@ export default function Home({ deck, progress, filters, setFilters, onStudy, onQ
           <p><strong>Unofficial roster.</strong> {meta.basis_note.replace(/^Unofficial roster\.\s*/, "")}</p>
           {(noPortrait > 0 || meta.pending_seats.length > 0) && (
             <p className="small">
-              {[noPortrait ? `${plural(noPortrait, "person", "people")} without a freely licensed portrait yet` : "",
+              {[noPortrait ? `${plural(noPortrait, "person", "people")} without a usable portrait yet` : "",
                 meta.pending_seats.length ? `${plural(meta.pending_seats.length, "seat")} still open` : ""].filter(Boolean).join(" and ")} — listed
               under <a href="#about" onClick={(e) => { e.preventDefault(); const d = document.getElementById("about") as HTMLDetailsElement | null; if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth" }); } }}>About this deck</a>.
             </p>
@@ -137,9 +137,19 @@ export default function Home({ deck, progress, filters, setFilters, onStudy, onQ
             <span>Study cards</span><span className="btn-sub">{plural(studyIds.length, "card")}</span>
           </button>
           <button className="btn btn-big" disabled={!active.length} onClick={() => onQuiz(active.map((p) => p.id))}>
-            <span>Quick quiz</span><span className="btn-sub">{quizLen ? plural(quizLen, "question") : "no questions"} · face → name</span>
+            <span>Quick quiz</span><span className="btn-sub">{quizLen ? plural(quizLen, "question") : "no questions"} · {filters.quizDirection === "name" ? "name → face" : "face → name"}</span>
           </button>
         </div>
+        <fieldset className="mini-seg">
+          <legend>Quiz direction</legend>
+          {([["face", "Face → name"], ["name", "Name → face"]] as const).map(([v, label]) => (
+            <label key={v} className={filters.quizDirection === v ? "is-on" : ""}>
+              <input type="radio" name={`${filterName}-dir`} value={v} checked={filters.quizDirection === v}
+                onChange={() => setFilters({ ...filters, quizDirection: v })} />
+              <span>{label}</span>
+            </label>
+          ))}
+        </fieldset>
         <div className="study-options">
           {knownInActive > 0 && (
             <label className="check">
