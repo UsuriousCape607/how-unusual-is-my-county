@@ -110,9 +110,9 @@ and permission.
 
 ## Putting it online
 
-**Hosted page:** a copy of the built site was published as a private claude.ai page (link in the session summary). Re-publish
-after changes with `npm run build && npm run artifact`, which writes a page fragment `dist/artifact.html` plus the list of
-files to publish beside it.
+**Hosted page:** https://claude.ai/artifact/54oChw4V6Wqx7YbRc61yWh (published 2026-11-28; private until the owner shares
+it from the page's Share menu). To re-publish after changes, run `npm run build && npm run artifact`: it writes the page
+fragment `dist/artifact.html` and `dist/artifact-files.json`, the list of files to publish beside it.
 
 **Its own repository and GitHub Pages:** this session could not create a repository (its GitHub access covers only the
 parent repo). To move the app:
