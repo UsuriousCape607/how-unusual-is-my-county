@@ -4,7 +4,7 @@ This guide is for whoever curates the deck. The page reads two files and nothing
 
 | File | What goes in it |
 | --- | --- |
-| `public/data/roster.json` | **The real deck.** Only people verified as entering the 120th Congress. Empty today, so the page shows “Awaiting verified roster”. |
+| `public/data/roster.json` | **The real deck.** People entering the 120th Congress. Today: an unofficial roster built from race calls by `scripts/roster/` (see its README). If it has no records, the page shows “Awaiting verified roster”. |
 | `public/data/demo-roster.json` | **The synthetic demo.** Invented people only (`record_status: "synthetic-demo"`). Never put a real person here. |
 | `public/portraits/congress-120/` | Portrait files for the real deck. |
 | `public/portraits/demo/` | Drawn demo portraits, made by `npm run portraits:demo`. |
@@ -31,8 +31,17 @@ chosen races, include only those records and say so in `scope_note`. The page sh
 
 ## 2. Sources and verification
 
-A record reaches the deck only when `record_status` is `"verified"` and every claim the card shows has a dated
-source. Each source lists what it `supports`:
+A record reaches the deck only when its `record_status` is listed in the deck's `accept_record_statuses` and every claim
+the card shows has a dated source:
+
+| `record_status` | Meaning | Card label |
+| --- | --- | --- |
+| `verified` | Checked against official certification or official member profiles | “Verified record” |
+| `called` | Race called by news organizations and sourced, not yet certified (accepted only if the deck lists `"called"`) | “Unofficial · race called” |
+| `provisional` | Still being checked; never shown | — |
+
+The current roster accepts `["verified", "called"]` and sets `basis_note`, which the home page shows as the “Unofficial
+roster” notice. To go official-only, set `accept_record_statuses` to `["verified"]`. Each source lists what it `supports`:
 
 | Claim | Needed when | Good sources |
 | --- | --- | --- |
@@ -41,7 +50,8 @@ source. Each source lists what it `supports`:
 | `entry_status` | always | The Biographical Directory of the U.S. Congress (bioguide.congress.gov) for any earlier service. A first-time member has no earlier entry. |
 | `party` | only if you fill in `party` | The official ballot or certification, or the official member profile. |
 | `portrait` | always | The page the portrait file came from (see section 3). |
-| `context_fact` | only if you fill in `context_fact` (one short line, max 160 characters) | A source you would cite in class. Leave it out if the source is weak. |
+| `seat_note` | only if you fill in `seat_note` (e.g. “Defeated Dan Sullivan (R)”, max 160 characters) | The race-call report or a results page. |
+| `context_fact` | only if you fill in `context_fact` (one short background line, max 160 characters) | A source you would cite in class. Leave it out if the source is weak. |
 
 Today's official House and Senate member lists describe the **119th** Congress. Don't use them as the incoming
 roster. Once the 120th Congress is sworn in (January 3, 2027), switch names, offices and portraits to official member
@@ -107,7 +117,10 @@ Field rules (enforced by `src/lib/validate.ts`):
 - `district`: `null` for the Senate. In the House: a number from 1 to the state's seat count (2020 apportionment),
   or `"AL"` for one-seat states (AK, DE, ND, SD, VT, WY), DC and the territories (delegates / resident commissioner).
 - `record_status`: `"provisional"` while you are still checking. Provisional records stay out of the deck, and the
-  page shows only their ID.
+  page shows only their ID. A record that passes everything except the portrait is named under *About this deck* (“not in
+  the cards yet”) without a card.
+- `portrait_position` (optional): where the 3:4 frame sits on the photo, e.g. `"50% 20%"`. It moves the crop and never edits the image.
+- `pending_seats` (deck level): seats with no winner to show yet, e.g. `{ "label": "House: LA-5", "note": "No winner listed yet." }`.
 - Dates are `YYYY-MM-DD` and can't be in the future.
 
 ## 5. Check before publishing

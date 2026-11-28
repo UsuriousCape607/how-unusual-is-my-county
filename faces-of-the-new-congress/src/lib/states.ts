@@ -47,3 +47,11 @@ export function seatLabel(p: { chamber: "House" | "Senate"; state: string; distr
   if (p.district === "AL") return `U.S. House · ${name} (at-large)`;
   return `U.S. House · ${name}'s ${ordinal(p.district as number)} District`;
 }
+
+/** Compact seat label for grids: "Senate · Texas", "House · TX-21", "House · VT (at-large)", "House · Guam (Delegate)". */
+export function seatShort(p: { chamber: "House" | "Senate"; state: string; district: number | "AL" | null }): string {
+  if (p.chamber === "Senate") return `Senate · ${stateName(p.state)}`;
+  if (NON_STATE_SEATS[p.state]) return `House · ${stateName(p.state)} (${NON_STATE_SEATS[p.state]})`;
+  if (p.district === "AL") return `House · ${p.state} (at-large)`;
+  return `House · ${p.state}-${p.district}`;
+}

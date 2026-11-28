@@ -1,1 +1,3 @@
 tsconfig.tsbuildinfo
+data/roster-build/cache/
+data/roster-build/legislators-*.yaml

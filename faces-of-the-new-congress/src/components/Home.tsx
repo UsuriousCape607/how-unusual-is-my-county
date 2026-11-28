@@ -1,7 +1,7 @@
 import { useId, useMemo, useRef, useState } from "react";
 import type { LoadedDeck, Person } from "../types";
 import type { Progress } from "../lib/useProgress";
-import { applyFilters, searchByName, type Filters, type ViewFilter } from "../lib/filters";
+import { applyFilters, inScope, searchByName, type Filters, type ViewFilter } from "../lib/filters";
 import { QUIZ_LENGTH } from "../lib/quiz";
 import { plural } from "../lib/format";
 import { seatLabel, stateName } from "../lib/states";
@@ -15,14 +15,19 @@ interface Props {
   setFilters: (f: Filters) => void;
   onStudy: (ids: string[], opts?: { firstId?: string }) => void;
   onQuiz: (ids: string[]) => void;
+  onBrowse: () => void;
   onDemo: () => void;
 }
 
-export default function Home({ deck, progress, filters, setFilters, onStudy, onQuiz, onDemo }: Props) {
-  const { people, meta } = deck;
+export default function Home({ deck, progress, filters, setFilters, onStudy, onQuiz, onBrowse, onDemo }: Props) {
+  const { meta } = deck;
+  const people = useMemo(() => inScope(deck.people, filters), [deck.people, filters]);
+  const switchers = deck.people.filter((p) => p.entry_status === "chamber-switch").length;
   const filterName = useId();
   const reviewCount = people.filter((p) => progress.status[p.id] === "review").length;
-  const active = useMemo(() => applyFilters(people, filters, progress.status), [people, filters, progress.status]);
+  const active = useMemo(() => applyFilters(deck.people, filters, progress.status), [deck.people, filters, progress.status]);
+  const studyIds = (filters.skipKnown ? active.filter((p) => progress.status[p.id] !== "known") : active).map((p) => p.id);
+  const knownInActive = active.length - active.filter((p) => progress.status[p.id] !== "known").length;
   const states = useMemo(() => [...new Set(people.map((p) => p.state))].sort((a, b) => stateName(a).localeCompare(stateName(b))), [people]);
   const parties = useMemo(() => [...new Set(people.flatMap((p) => (p.party ? [p.party] : [])))].sort(), [people]);
   const counts: Record<ViewFilter, number> = {
@@ -31,8 +36,10 @@ export default function Home({ deck, progress, filters, setFilters, onStudy, onQ
     Senate: people.filter((p) => p.chamber === "Senate").length,
     review: reviewCount,
   };
+  const noPortrait = deck.heldBack.filter((h) => h.person).length;
+  const moreOn = !!(filters.state || filters.party || filters.includeSwitch);
 
-  if (meta.kind === "real" && people.length === 0) {
+  if (meta.kind === "real" && deck.people.length === 0) {
     return (
       <>
         <section className="panel awaiting" aria-labelledby="awaiting-title">
@@ -61,6 +68,19 @@ export default function Home({ deck, progress, filters, setFilters, onStudy, onQ
 
   return (
     <>
+      {meta.basis_note && (
+        <section className="basis-note" aria-label="About this roster">
+          <p><strong>Unofficial roster.</strong> {meta.basis_note.replace(/^Unofficial roster\.\s*/, "")}</p>
+          {(noPortrait > 0 || meta.pending_seats.length > 0) && (
+            <p className="small">
+              {[noPortrait ? `${plural(noPortrait, "person", "people")} without a freely licensed portrait yet` : "",
+                meta.pending_seats.length ? `${plural(meta.pending_seats.length, "seat")} still open` : ""].filter(Boolean).join(" and ")} — listed
+              under <a href="#about" onClick={(e) => { e.preventDefault(); const d = document.getElementById("about") as HTMLDetailsElement | null; if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth" }); } }}>About this deck</a>.
+            </p>
+          )}
+        </section>
+      )}
+
       <section className="summary" aria-label="This deck">
         <div className="stat"><strong>{people.length}</strong><span>{people.length === 1 ? "person" : "people"} in this deck</span></div>
         <div className="stat"><strong>{progress.studied.size}</strong><span>studied this session</span></div>
@@ -81,9 +101,9 @@ export default function Home({ deck, progress, filters, setFilters, onStudy, onQ
           ))}
         </fieldset>
 
-        {(states.length > 1 || parties.length > 0) && (
-          <details className="more-filters" open={!!(filters.state || filters.party)}>
-            <summary>More filters{filters.state || filters.party ? " (on)" : ""}</summary>
+        {(states.length > 1 || parties.length > 0 || switchers > 0) && (
+          <details className="more-filters" open={moreOn}>
+            <summary>More filters{moreOn ? " (on)" : ""}</summary>
             <div className="filter-fields">
               <label>State
                 <select value={filters.state} onChange={(e) => setFilters({ ...filters, state: e.target.value })}>
@@ -103,17 +123,33 @@ export default function Home({ deck, progress, filters, setFilters, onStudy, onQ
                 <button className="btn-link" onClick={() => setFilters({ ...filters, state: "", party: "" })}>Clear</button>
               )}
             </div>
+            {switchers > 0 && (
+              <label className="check">
+                <input type="checkbox" checked={filters.includeSwitch} onChange={(e) => setFilters({ ...filters, includeSwitch: e.target.checked })} />
+                <span>Include {plural(switchers, "House member")} moving to the Senate <span className="muted">(already in Congress, so left out by default)</span></span>
+              </label>
+            )}
           </details>
         )}
 
         <div className="start-actions">
-          <button className="btn btn-primary btn-big" disabled={!active.length} onClick={() => onStudy(active.map((p) => p.id))}>
-            <span>Study cards</span><span className="btn-sub">{plural(active.length, "card")}</span>
+          <button className="btn btn-primary btn-big" disabled={!studyIds.length} onClick={() => onStudy(studyIds)}>
+            <span>Study cards</span><span className="btn-sub">{plural(studyIds.length, "card")}</span>
           </button>
           <button className="btn btn-big" disabled={!active.length} onClick={() => onQuiz(active.map((p) => p.id))}>
             <span>Quick quiz</span><span className="btn-sub">{quizLen ? plural(quizLen, "question") : "no questions"} · face → name</span>
           </button>
         </div>
+        <div className="study-options">
+          {knownInActive > 0 && (
+            <label className="check">
+              <input type="checkbox" checked={filters.skipKnown} onChange={(e) => setFilters({ ...filters, skipKnown: e.target.checked })} />
+              <span>Skip the {plural(knownInActive, "card")} marked “I know this” when studying</span>
+            </label>
+          )}
+          <button className="btn btn-quiet btn-small browse-link" disabled={!active.length} onClick={onBrowse}>Browse all {active.length} faces →</button>
+        </div>
+        {active.length > 0 && !studyIds.length && <p className="note small" role="status">You’ve marked every card here “I know this”. Untick “Skip” to study them again, or take a quiz.</p>}
         {!active.length && (
           <p className="note small" role="status">
             {filters.view === "review"
@@ -124,7 +160,7 @@ export default function Home({ deck, progress, filters, setFilters, onStudy, onQ
         {people.length > 0 && people.length < 4 && <p className="note small">Practice fixture: with fewer than four people, each quiz question lists every name.</p>}
       </section>
 
-      <NameSearch people={people} onOpen={(id) => onStudy(active.some((p) => p.id === id) ? active.map((p) => p.id) : [id], { firstId: id })} />
+      <NameSearch people={deck.people} onOpen={(id) => onStudy(active.some((p) => p.id === id) ? active.map((p) => p.id) : [id], { firstId: id })} />
 
       <ResetProgress deckTitle={meta.kind === "demo" ? "the synthetic demo deck" : "this deck"} onReset={progress.reset}
         hasProgress={Object.keys(progress.status).length > 0 || progress.studied.size > 0} />
@@ -143,13 +179,13 @@ function NameSearch({ people, onOpen }: { people: Person[]; onOpen: (id: string)
       <h2 id="search-title" className="section-title">Look up a name</h2>
       <p className="muted small">For reference. Recall practice works better from the face first.</p>
       <label htmlFor={inputId} className="sr-only">Name</label>
-      <input id={inputId} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="e.g. Castellanos" autoComplete="off" spellCheck={false} />
+      <input id={inputId} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={people.length ? `e.g. ${[...people].sort((a, b) => a.full_name.localeCompare(b.full_name))[0].full_name.split(" ").slice(-1)[0]}` : ""} autoComplete="off" spellCheck={false} />
       {q.trim() && (
         results.length ? (
           <ul className="person-list search-results" aria-label="Matching names">
             {results.map((p) => (
               <li key={p.id}>
-                <Portrait url={p.portrait_url} alt={`Portrait of ${p.full_name}`} size="thumb" />
+                <Portrait url={p.portrait_url} position={p.portrait_position} alt={`Portrait of ${p.full_name}`} size="thumb" />
                 <div className="pl-text"><strong>{p.full_name}</strong><br /><span className="muted small">{seatLabel(p)}</span></div>
                 <button className="btn btn-small" onClick={() => onOpen(p.id)}>Open card</button>
               </li>

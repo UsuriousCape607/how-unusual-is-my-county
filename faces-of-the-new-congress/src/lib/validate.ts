@@ -4,15 +4,16 @@
 // A record that fails any check is held back: it never appears in study or quiz, and the page shows only its ID
 // (never an unverified name). Deck-level problems that make the whole file unusable throw DeckError.
 
-import type { Chamber, DeckKind, DeckMeta, District, EntryStatus, HeldBack, LoadedDeck, Person, RecordStatus, Source, SourceClaim } from "../types";
-import { HOUSE_SEATS, NON_STATE_SEATS, STATE_NAMES } from "./states";
+import type { Chamber, DeckKind, DeckMeta, District, EntryStatus, HeldBack, LoadedDeck, PendingSeat, Person, RecordStatus, Source, SourceClaim } from "../types";
+import { HOUSE_SEATS, NON_STATE_SEATS, STATE_NAMES, seatLabel } from "./states";
 
 export class DeckError extends Error {}
 
 export const ENTRY_STATUSES: EntryStatus[] = ["first-time", "returning-after-gap", "chamber-switch"];
 export const DEFAULT_ENTRY_STATUSES: EntryStatus[] = ["first-time", "returning-after-gap"];
-const RECORD_STATUSES: RecordStatus[] = ["verified", "provisional", "synthetic-demo"];
-const CLAIMS: SourceClaim[] = ["election", "office", "entry_status", "party", "portrait", "context_fact"];
+const RECORD_STATUSES: RecordStatus[] = ["verified", "called", "provisional", "synthetic-demo"];
+const CLAIMS: SourceClaim[] = ["election", "office", "entry_status", "party", "portrait", "context_fact", "seat_note"];
+const POSITION_RE = /^\d{1,3}% \d{1,3}%$/;
 const ID_RE = /^[a-z0-9][a-z0-9-]{1,63}$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const MAX_NAME = 80;
@@ -74,6 +75,25 @@ function readMeta(raw: Obj, expected: DeckKind): { meta: DeckMeta; warnings: str
   const vt = raw.verified_through;
   if (vt !== null && vt !== undefined && !isIsoDate(vt)) throw new DeckError(`"verified_through" must be null or a YYYY-MM-DD date.`);
 
+  let accept: RecordStatus[] = expected === "demo" ? ["synthetic-demo"] : ["verified"];
+  if (raw.accept_record_statuses !== undefined) {
+    const a = raw.accept_record_statuses;
+    const allowed: RecordStatus[] = expected === "demo" ? ["synthetic-demo"] : ["verified", "called"];
+    if (!Array.isArray(a) || !a.length || !a.every((x) => allowed.includes(x as RecordStatus))) {
+      throw new DeckError(`"accept_record_statuses" must list one or more of: ${allowed.join(", ")}.`);
+    }
+    accept = a as RecordStatus[];
+  }
+
+  const pending: PendingSeat[] = [];
+  if (raw.pending_seats !== undefined) {
+    if (!Array.isArray(raw.pending_seats)) throw new DeckError(`"pending_seats" must be a list.`);
+    for (const ps of raw.pending_seats) {
+      if (!isObj(ps) || !isStr(ps.label)) throw new DeckError(`Each pending seat needs a "label".`);
+      pending.push({ label: ps.label.trim(), note: isStr(ps.note) ? ps.note.trim() : "" });
+    }
+  }
+
   return {
     warnings,
     meta: {
@@ -87,7 +107,10 @@ function readMeta(raw: Obj, expected: DeckKind): { meta: DeckMeta; warnings: str
       scope: need("scope"),
       scope_note: isStr(raw.scope_note) ? raw.scope_note.trim() : undefined,
       include_entry_statuses: include,
+      accept_record_statuses: accept,
       verified_through: (vt as string | null | undefined) ?? null,
+      basis_note: isStr(raw.basis_note) ? raw.basis_note.trim() : undefined,
+      pending_seats: pending,
     },
   };
 }
@@ -146,7 +169,8 @@ function readSources(raw: unknown, kind: DeckKind, today: string, reasons: strin
   return out;
 }
 
-interface Candidate { id: string; person?: Person; reasons: string[] }
+interface Candidate { id: string; person?: Person; reasons: string[]; portraitOnly?: HeldBack["person"] }
+const PORTRAIT_REASON = /^(no portrait|missing portrait_credit|missing portrait_use_rights|no source for: portrait)/;
 
 function readRecord(r: unknown, index: number, meta: DeckMeta, today: string): Candidate {
   const reasons: string[] = [];
@@ -159,6 +183,7 @@ function readRecord(r: unknown, index: number, meta: DeckMeta, today: string): C
   else if (meta.kind === "real" && status === "provisional") reasons.push("provisional: not yet verified");
   else if (meta.kind === "real" && status === "synthetic-demo") reasons.push("synthetic-demo record in the real roster (move it to demo-roster.json)");
   else if (meta.kind === "demo" && status !== "synthetic-demo") reasons.push(`${status} record in the synthetic demo deck (real records belong in roster.json)`);
+  else if (!meta.accept_record_statuses.includes(status)) reasons.push(`record_status "${status}" is not accepted by this deck (accept_record_statuses)`);
 
   const name = isStr(r.full_name) ? r.full_name.trim().replace(/\s+/g, " ") : "";
   if (!name) reasons.push("missing full_name");
@@ -181,16 +206,24 @@ function readRecord(r: unknown, index: number, meta: DeckMeta, today: string): C
   }
 
   const portrait = isStr(r.portrait_url) ? r.portrait_url.trim() : "";
-  if (!portrait) reasons.push("no portrait");
+  if (!portrait) reasons.push(isStr(r.portrait_missing_reason) ? `no portrait (${r.portrait_missing_reason.trim()})` : "no portrait");
   else if (!isUsablePortraitPath(portrait)) reasons.push(`portrait_url "${portrait}" is not a relative image path in public/ or an https URL`);
   if (!isStr(r.portrait_credit)) reasons.push("missing portrait_credit");
   if (!isStr(r.portrait_use_rights)) reasons.push("missing portrait_use_rights");
 
-  let context: string | undefined;
-  if (r.context_fact !== undefined && r.context_fact !== null) {
-    if (!isStr(r.context_fact)) reasons.push("context_fact must be text when present");
-    else if (r.context_fact.trim().length > MAX_CONTEXT) reasons.push(`context_fact longer than ${MAX_CONTEXT} characters`);
-    else context = r.context_fact.trim();
+  const optLine = (key: "context_fact" | "seat_note"): string | undefined => {
+    const v = r[key];
+    if (v === undefined || v === null) return undefined;
+    if (!isStr(v)) { reasons.push(`${key} must be text when present`); return undefined; }
+    if (v.trim().length > MAX_CONTEXT) { reasons.push(`${key} longer than ${MAX_CONTEXT} characters`); return undefined; }
+    return v.trim();
+  };
+  const context = optLine("context_fact");
+  const seatNote = optLine("seat_note");
+  let position: string | undefined;
+  if (r.portrait_position !== undefined && r.portrait_position !== null) {
+    if (typeof r.portrait_position === "string" && POSITION_RE.test(r.portrait_position.trim())) position = r.portrait_position.trim();
+    else reasons.push(`portrait_position must look like "50% 20%"`);
   }
 
   const sources = readSources(r.sources, meta.kind, today, reasons);
@@ -201,6 +234,7 @@ function readRecord(r: unknown, index: number, meta: DeckMeta, today: string): C
     if (party) needed.push("party");
     if (portrait) needed.push("portrait");
     if (context) needed.push("context_fact");
+    if (seatNote) needed.push("seat_note");
     const missing = needed.filter((c) => !covered.has(c));
     if (missing.length) reasons.push(`no source for: ${missing.join(", ")}`);
     if (!isIsoDate(r.verified_on)) reasons.push(`needs "verified_on" (YYYY-MM-DD)`);
@@ -208,14 +242,20 @@ function readRecord(r: unknown, index: number, meta: DeckMeta, today: string): C
     else verifiedOn = r.verified_on;
   }
 
-  if (reasons.length) return { id, reasons };
+  if (reasons.length) {
+    // Everything but the portrait checks out: the person can be named, just not shown as a card.
+    const onlyPortrait = reasons.every((x) => PORTRAIT_REASON.test(x));
+    const portraitOnly = onlyPortrait && (chamber === "House" || chamber === "Senate")
+      ? { full_name: name, seat: seatLabel({ chamber: chamber as Chamber, state, district }), party, chamber: chamber as Chamber } : undefined;
+    return { id, reasons, portraitOnly };
+  }
   return {
     id,
     reasons,
     person: {
       id, full_name: name, chamber: chamber as Chamber, state, district, party, entry_status: entry,
       portrait_url: portrait, portrait_credit: (r.portrait_credit as string).trim(),
-      portrait_use_rights: (r.portrait_use_rights as string).trim(), context_fact: context, sources,
+      portrait_use_rights: (r.portrait_use_rights as string).trim(), portrait_position: position, seat_note: seatNote, context_fact: context, sources,
       record_status: status, verified_on: verifiedOn,
     },
   };
@@ -249,7 +289,10 @@ export function validateDeck(raw: unknown, kind: DeckKind, today = todayIso()): 
   }
 
   const people = candidates.flatMap((c) => (c.person ? [c.person] : []));
-  const heldBack: HeldBack[] = candidates.filter((c) => !c.person).map((c) => ({ id: c.id, reasons: c.reasons }));
+  const heldBack: HeldBack[] = candidates.filter((c) => !c.person).map((c) => {
+    const portraitOnly = c.portraitOnly && c.reasons.every((x) => PORTRAIT_REASON.test(x)) ? c.portraitOnly : undefined; // not after duplicate checks
+    return portraitOnly ? { id: c.id, reasons: c.reasons, person: portraitOnly } : { id: c.id, reasons: c.reasons };
+  });
 
   if (candidates.some((c) => c.reasons.some((x) => x.startsWith("synthetic-demo record in the real roster")))) {
     warnings.push("The real roster contains synthetic-demo records. They are held back and never shown.");

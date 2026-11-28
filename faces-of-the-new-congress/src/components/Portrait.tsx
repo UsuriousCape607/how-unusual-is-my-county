@@ -4,7 +4,9 @@ import { portraitSrc } from "../lib/deck";
 interface Props {
   url: string;
   alt: string;
-  size?: "large" | "thumb";
+  /** CSS object-position for the crop, from the roster (e.g. "50% 20%"). */
+  position?: string;
+  size?: "large" | "thumb" | "tile";
   onUnavailable?: () => void;
 }
 
@@ -12,7 +14,7 @@ interface Props {
  * Consistent 3:4 crop with object-fit: cover; never stretched or overlaid. If the image fails, a neutral
  * placeholder says "Portrait unavailable" — no other person's picture is ever substituted.
  */
-export default function Portrait({ url, alt, size = "large", onUnavailable }: Props) {
+export default function Portrait({ url, alt, position, size = "large", onUnavailable }: Props) {
   const [failedUrl, setFailedUrl] = useState<string | null>(null);
   if (failedUrl === url) {
     return (
@@ -24,7 +26,8 @@ export default function Portrait({ url, alt, size = "large", onUnavailable }: Pr
   }
   return (
     <div className={`portrait ${size}`}>
-      <img src={portraitSrc(url)} alt={alt} decoding="async" draggable={false}
+      <img src={portraitSrc(url)} alt={alt} decoding="async" draggable={false} loading={size !== "large" ? "lazy" : undefined}
+        style={position ? { objectPosition: position } : undefined}
         onError={() => { setFailedUrl(url); onUnavailable?.(); }} />
     </div>
   );

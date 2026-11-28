@@ -7,7 +7,8 @@ const CLAIM: Record<SourceClaim, string> = {
   entry_status: "entry status",
   party: "party",
   portrait: "portrait",
-  context_fact: "context line",
+  context_fact: "background line",
+  seat_note: "seat note",
 };
 
 /** Quiet disclosure on the answer side: what each source supports, when it was checked, and the portrait's rights. */

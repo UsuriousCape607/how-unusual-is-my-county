@@ -136,7 +136,7 @@ export default function StudyView({ session, people, progress, onChange, onResta
       <article className="card" ref={cardRef} tabIndex={-1} aria-label={`Card ${index + 1} of ${total}`}>
         <div className="card-portrait">
           <div className="chip-row"><RecordChip person={person} /></div>
-          <Portrait key={person.id} url={person.portrait_url}
+          <Portrait key={person.id} url={person.portrait_url} position={person.portrait_position}
             alt={revealed ? `Portrait of ${person.full_name}` : `Portrait for card ${index + 1}; name hidden until you show the answer`} />
         </div>
 

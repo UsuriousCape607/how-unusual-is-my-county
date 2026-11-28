@@ -20,17 +20,20 @@ export interface Quiz {
 }
 
 /**
- * Questions come from `active` (the filtered deck). Wrong options come from `pool` (the whole loaded deck), so a
- * small filter such as "Review again" still gets four names when the deck has at least four people.
+ * Questions come from `active` (the filtered deck). Wrong options come from `pool` (the whole deck in scope), same
+ * chamber first, so a small filter such as "Review again" still gets four names when the deck has at least four people.
  */
 export function buildQuiz(active: readonly Person[], pool: readonly Person[], length = QUIZ_LENGTH, rng: () => number = Math.random): Quiz {
   const byId = new Map<string, Person>();
   for (const p of [...pool, ...active]) byId.set(p.id, p);
-  const everyone = [...byId.keys()];
+  const everyone = [...byId.values()];
   const choicesPerQuestion = Math.min(CHOICES, everyone.length);
   const picked = shuffle(active, rng).slice(0, Math.max(0, length));
   const questions = picked.map((p) => {
-    const others = shuffle(everyone.filter((id) => id !== p.id), rng).slice(0, choicesPerQuestion - 1);
+    // Prefer wrong options from the same chamber (senators vs. senators is the useful distinction); top up from everyone.
+    const same = shuffle(everyone.filter((o) => o.id !== p.id && o.chamber === p.chamber), rng).map((o) => o.id);
+    const rest = shuffle(everyone.filter((o) => o.id !== p.id && o.chamber !== p.chamber), rng).map((o) => o.id);
+    const others = [...same, ...rest].slice(0, choicesPerQuestion - 1);
     return { personId: p.id, choiceIds: shuffle([p.id, ...others], rng) };
   });
   return { questions, choicesPerQuestion, smallDeck: everyone.length < CHOICES };

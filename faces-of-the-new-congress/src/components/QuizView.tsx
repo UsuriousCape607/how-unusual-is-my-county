@@ -105,7 +105,7 @@ export default function QuizView({ session, people, progress, onChange, onRetry,
             <ul className="person-list">
               {missed.map((p) => (
                 <li key={p.id}>
-                  <Portrait url={p.portrait_url} alt={`Portrait of ${p.full_name}`} size="thumb" />
+                  <Portrait url={p.portrait_url} position={p.portrait_position} alt={`Portrait of ${p.full_name}`} size="thumb" />
                   <div className="pl-text"><strong>{p.full_name}</strong><br /><span className="muted small">{seatLabel(p)}</span></div>
                 </li>
               ))}
@@ -146,7 +146,7 @@ export default function QuizView({ session, people, progress, onChange, onRetry,
       <article className="card">
         <div className="card-portrait">
           <div className="chip-row"><RecordChip person={person} /></div>
-          <Portrait key={`${index}-${person.id}`} url={person.portrait_url} alt={`Portrait for question ${index + 1} of ${total}`}
+          <Portrait key={`${index}-${person.id}`} url={person.portrait_url} position={person.portrait_position} alt={`Portrait for question ${index + 1} of ${total}`}
             onUnavailable={() => setUnavailable(index)} />
         </div>
 

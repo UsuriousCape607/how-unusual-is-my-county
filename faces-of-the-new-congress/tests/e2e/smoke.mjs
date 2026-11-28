@@ -45,18 +45,57 @@ try {
   page.on("pageerror", (e) => errors.push(String(e)));
   page.on("request", (r) => { if (!r.url().startsWith(BASE) && !r.url().startsWith("data:")) external.push(r.url()); });
 
-  // 1. Real deck: scope + cutoff, and the empty roster is shown as awaiting, not filled with anything.
+  // 1. Real deck: unofficial roster from race calls, scope + date, opt-in chamber switchers, browse, credits.
+  const roster = JSON.parse(readFileSync("public/data/roster.json", "utf8"));
+  const carded = roster.records.filter((r) => r.portrait_url);
+  const defaultN = carded.filter((r) => r.entry_status !== "chamber-switch").length;
+  const switchN = carded.filter((r) => r.entry_status === "chamber-switch").length;
+  const peopleCount = async () => Number((await page.textContent(".summary .stat:first-child strong")).trim());
   await page.goto(BASE);
-  await page.waitForSelector("text=Awaiting verified roster");
+  await page.waitForSelector(".summary");
   const scope = await page.textContent(".scope-line");
-  check("scope line names the 2026 midterms, the 120th Congress and the roster status", /2026 midterms · 120th Congress · awaiting verified roster/.test(scope), scope);
-  check("real deck shows no cards while the roster is empty", (await page.$$(".card, .summary")).length === 0);
-  await page.screenshot({ path: `${SHOTS}/real-deck-awaiting.png` });
+  check("scope line says unofficial roster from race calls, with the check date", /2026 midterms · 120th Congress · unofficial roster from race calls · checked \w+ \d+, 2026/.test(scope), scope);
+  check("unofficial-roster notice is shown", (await page.textContent(".basis-note")).includes("Unofficial roster"));
+  check("deck count = people with a usable portrait, switchers left out", (await peopleCount()) === defaultN, `${await peopleCount()} vs ${defaultN}`);
+  if (switchN) {
+    await page.click(".more-filters summary");
+    await page.check(".more-filters input[type=checkbox]");
+    check("ticking 'Include House members moving to the Senate' adds them", (await peopleCount()) === defaultN + switchN);
+    await page.uncheck(".more-filters input[type=checkbox]");
+  }
+  await page.click(".about summary");
+  const about = await page.textContent(".about");
+  check("open seats are listed", roster.pending_seats.every((s) => about.includes(s.label)));
+  check("people without a usable portrait are named (they passed every other check)", roster.records.filter((r) => !r.portrait_url).every((r) => about.includes(r.full_name)));
+  await page.screenshot({ path: `${SHOTS}/real-home.png`, fullPage: true });
+
+  await page.click(".browse-link");
+  await page.waitForSelector(".face-tile");
+  check("browse shows every face in scope", (await page.locator(".face-tile").count()) === defaultN);
+  await page.waitForTimeout(600);
+  await page.screenshot({ path: `${SHOTS}/real-browse.png` });
+  await page.check(".browse .check input");
+  const hidden = await page.locator(".tile-name").allTextContents();
+  check("hide-names mode hides every name", hidden.every((t) => t === "Who is this?"));
+  await page.locator(".face-tile").first().click();
+  check("tapping a hidden face reveals its name", (await page.locator(".face-tile").first().textContent()).includes("·"));
+  await page.uncheck(".browse .check input");
+  await page.locator(".face-tile").first().click();
+  await page.waitForSelector(".person-name");
+  check("a real card shows the race-called status with its date", /Race called · unofficial · checked/.test(await page.textContent(".answer")));
+  await page.click(".sources summary");
+  const links = await page.locator(".sources a").evaluateAll((as) => as.map((a) => a.href));
+  check("Sources link a race-call report and the pinned Wikipedia revision", links.some((h) => /oldid=\d+/.test(h)) && links.length >= 3, `${links.length} links`);
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: `${SHOTS}/real-card.png` });
+  await fresh(page, "#congress-credits");
+  await page.waitForSelector(".credits table");
+  check("credits page lists a credit and license for every carded person", (await page.locator(".credits tbody tr").count()) === carded.length);
 
   // 2. Demo deck is separate and labeled.
-  await page.click("text=Try the synthetic demo");
+  await page.goto(`${BASE}#demo`);
   await page.waitForSelector(".summary");
-  check("demo URL is separate", page.url().endsWith("#/demo"));
+  check("demo URL is separate", page.url().endsWith("#demo"));
   check("demo banner is shown", /Synthetic demo.*None of them is a real member of Congress/s.test(await page.textContent(".demo-banner")));
   check("deck count matches the demo file", (await page.textContent(".summary .stat:first-child strong")).trim() === String(demo.records.length));
   await page.screenshot({ path: `${SHOTS}/demo-home.png`, fullPage: true });
@@ -174,7 +213,7 @@ try {
   // Choice order is shuffled per session (several fresh quizzes on the same deck).
   const orders = new Set([firstOrder.join()]);
   for (let k = 0; k < 4; k++) {
-    await page.goto(`${BASE}#/demo`);
+    await page.goto(`${BASE}#demo`);
     await page.waitForSelector(".summary");
     await page.click(".start-actions .btn:not(.btn-primary)");
     await page.waitForSelector(".choice");
@@ -183,7 +222,7 @@ try {
   check("question/choice order differs between sessions", orders.size > 1, `${orders.size} distinct first questions in 5 runs`);
 
   // 8. Reset progress with confirmation.
-  await page.goto(`${BASE}#/demo`);
+  await page.goto(`${BASE}#demo`);
   await page.waitForSelector(".summary");
   check("review set includes study marks and quiz misses", (await reviewCount(page)) >= 2);
   await page.click("button:has-text('Reset progress…')");
@@ -197,12 +236,12 @@ try {
   // 9. A portrait that fails to load shows a neutral placeholder; the quiz lets you skip, unscored.
   expect404 = true;
   await page.route("**/portraits/demo/*.svg", (route) => route.fulfill({ status: 404, body: "" }));
-  await page.goto(`${BASE}#/demo/study`);
+  await page.goto(`${BASE}#demo-study`);
   await page.waitForSelector(".portrait-missing");
   check("missing portrait shows “Portrait unavailable”", (await page.textContent(".card .portrait-missing")).includes("Portrait unavailable") && (await page.$(".card .portrait img")) === null);
-  await page.goto(`${BASE}#/demo`);
+  await page.goto(`${BASE}#demo`);
   await page.waitForSelector(".summary");
-  await page.goto(`${BASE}#/demo/quiz`);
+  await page.goto(`${BASE}#demo-quiz`);
   await page.waitForSelector("button:has-text('Skip question')");
   check("quiz offers Skip when the portrait is unavailable, hiding the choices", (await page.$$(".choice")).length === 0);
   await page.unroute("**/portraits/demo/*.svg");
@@ -221,18 +260,19 @@ try {
       { ...ok, id: "fixture-provisional", full_name: "Hidden Provisional Name", record_status: "provisional" },
       { ...ok, id: "fixture-dup", full_name: "Hidden Duplicate One" }, { ...ok, id: "fixture-dup", full_name: "Hidden Duplicate Two" },
       { ...ok, id: "fixture-chamber", full_name: "Hidden Chamber Name", chamber: "Parliament" },
-      { ...ok, id: "fixture-noportrait", full_name: "Hidden Portrait Name", portrait_url: null },
+      { ...ok, id: "fixture-noportrait", full_name: "Named Without Portrait", portrait_url: null },
       { ...ok, id: "fixture-synthetic", full_name: "Hidden Synthetic Name", record_status: "synthetic-demo" },
     ],
   };
   await page.route("**/data/roster.json", (route) => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(fixture) }));
-  await fresh(page, "#/congress");
+  await fresh(page, "#congress");
   await page.waitForSelector(".summary");
   check("only the valid verified record is in the deck", (await page.textContent(".summary .stat:first-child strong")).trim() === "1");
   check("scope line shows the verified-through date", (await page.textContent(".scope-line")).includes("roster verified through November 20, 2026"));
   await page.click(".about summary");
   const aboutText = await page.textContent(".about");
-  check("held-back records listed by ID", ["fixture-provisional", "fixture-dup", "fixture-chamber", "fixture-noportrait", "fixture-synthetic"].every((id) => aboutText.includes(id)));
+  check("records that failed checks are listed by ID", ["fixture-provisional", "fixture-dup", "fixture-chamber", "fixture-synthetic"].every((id) => aboutText.includes(id)));
+  check("a record missing only its portrait is named under Not in the cards yet", (await page.textContent(".not-yet")).includes("Named Without Portrait"));
   check("no held-back name appears anywhere", !/Hidden/.test(await page.textContent("body")));
   await page.click(".start-actions .btn-primary");
   await page.waitForSelector(".card .portrait img");
@@ -241,12 +281,17 @@ try {
   check("verified card shows a dated Verified chip", (await page.textContent(".answer")).includes("Verified Nov 20, 2026"));
   await page.click(".sources summary");
   check("Sources link is listed with what it supports", (await page.getAttribute(".sources a", "href")) === "https://example.org/fixture");
-  await page.goto(`${BASE}#/congress/quiz`);
+  await page.goto(`${BASE}#congress-quiz`);
   await page.waitForSelector(".choice");
   check("one-person deck quiz is labeled a practice fixture", (await page.textContent(".quiz")).includes("Practice fixture"));
   await page.unroute("**/data/roster.json");
+  await page.route("**/data/roster.json", (route) => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ ...fixture, records: [] }) }));
+  await fresh(page, "#congress");
+  await page.waitForSelector("text=Awaiting verified roster");
+  check("an empty roster shows Awaiting verified roster, not cards", (await page.locator(".card, .summary").count()) === 0 && (await page.textContent(".scope-line")).includes("awaiting verified roster"));
+  await page.unroute("**/data/roster.json");
   await page.route("**/data/roster.json", (route) => route.fulfill({ status: 200, contentType: "application/json", body: "{ not json" }));
-  await fresh(page, "#/congress");
+  await fresh(page, "#congress");
   await page.waitForSelector(".panel.error");
   check("a broken roster file shows an error, not cards", (await page.textContent(".panel.error")).includes("not valid JSON"));
   await page.unroute("**/data/roster.json");
@@ -257,13 +302,13 @@ try {
   // 11. Phone: no sideways scrolling; touch taps work; portrait and controls share the first screen.
   const phone = await browser.newContext({ viewport: { width: 375, height: 700 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
   const mp = await phone.newPage();
-  for (const hash of ["#/congress", "#/demo", "#/demo/study", "#/demo/quiz"]) {
+  for (const hash of ["#congress", "#demo", "#demo-study", "#demo-quiz"]) {
     await mp.goto(`${BASE}${hash}`);
     await mp.waitForSelector(hash.endsWith("study") || hash.endsWith("quiz") ? ".card img" : "main h2");
     const [sw, iw] = await mp.evaluate(() => [document.documentElement.scrollWidth, window.innerWidth]);
     check(`375px: no horizontal scroll on ${hash}`, sw <= iw, `${sw} vs ${iw}`);
   }
-  await mp.goto(`${BASE}#/demo/study`);
+  await mp.goto(`${BASE}#demo-study`);
   await mp.waitForSelector(".card img");
   const box = await mp.$eval(".prompt .btn-primary", (el) => el.getBoundingClientRect().bottom);
   check("375×700: Show answer is visible with the portrait", box <= 700, `bottom at ${Math.round(box)}px`);
@@ -274,7 +319,7 @@ try {
   await mp.tap(".card-nav button:has-text('Next')");
   await mp.waitForFunction(() => document.querySelector(".counter")?.textContent?.includes("Card 2"));
   check("tap Next moves on", true);
-  await mp.goto(`${BASE}#/demo/quiz`);
+  await mp.goto(`${BASE}#demo-quiz`);
   await mp.waitForSelector(".choice");
   await mp.screenshot({ path: `${SHOTS}/phone-quiz.png` });
 } finally {

@@ -9,11 +9,15 @@ export type EntryStatus =
   | "returning-after-gap" // served in an earlier Congress, but not in the 119th
   | "chamber-switch"; // served in the 119th in the other chamber (excluded from the default deck)
 
-/** Only "verified" records reach the real study deck; "synthetic-demo" records only the demo deck. */
-export type RecordStatus = "verified" | "provisional" | "synthetic-demo";
+/**
+ * "verified": checked against official certification / member profiles.
+ * "called": the race was called by news organizations and the record is sourced, but results are not yet certified.
+ * A real deck accepts the statuses listed in its `accept_record_statuses`; "synthetic-demo" only ever reaches the demo deck.
+ */
+export type RecordStatus = "verified" | "called" | "provisional" | "synthetic-demo";
 
 /** What a source is cited for. A verified record needs a source for every claim it shows. */
-export type SourceClaim = "election" | "office" | "entry_status" | "party" | "portrait" | "context_fact";
+export type SourceClaim = "election" | "office" | "entry_status" | "party" | "portrait" | "context_fact" | "seat_note";
 
 export interface Source {
   title: string;
@@ -36,6 +40,11 @@ export interface Person {
   portrait_url: string;
   portrait_credit: string;
   portrait_use_rights: string;
+  /** CSS object-position for the 3:4 crop, e.g. "50% 20%" (moves the frame; never alters the image). */
+  portrait_position?: string;
+  /** One short sourced line about the seat, e.g. "Defeated Dan Sullivan (R)". */
+  seat_note?: string;
+  /** One short sourced line of background, e.g. "Previously: Lieutenant Governor of Illinois". */
   context_fact?: string;
   sources: Source[];
   record_status: RecordStatus;
@@ -56,13 +65,26 @@ export interface DeckMeta {
   scope: string;
   scope_note?: string;
   include_entry_statuses: EntryStatus[];
+  /** Which record statuses may appear in this deck (real decks: "verified" and optionally "called"). */
+  accept_record_statuses: RecordStatus[];
   verified_through: string | null;
+  /** Shown prominently when the deck includes unofficial ("called") records. */
+  basis_note?: string;
+  /** Seats with no winner to show yet (runoffs, appointments). */
+  pending_seats: PendingSeat[];
 }
 
-/** A record kept out of the deck, with the reasons. Only the ID is shown on the page, never an unverified name. */
+export interface PendingSeat { label: string; note: string }
+
+/**
+ * A record kept out of the deck, with the reasons. Normally only the ID is shown, never an unverified name.
+ * `person` is set only when the record passed every identity and sourcing check and lacks just a usable portrait,
+ * so the page can still name them ("not in the cards yet").
+ */
 export interface HeldBack {
   id: string;
   reasons: string[];
+  person?: { full_name: string; seat: string; party?: string; chamber: Chamber };
 }
 
 export interface LoadedDeck {

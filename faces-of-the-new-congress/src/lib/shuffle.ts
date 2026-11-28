@@ -18,3 +18,9 @@ export function seededRng(seed: number): () => number {
     return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
   };
 }
+
+/** Study order: "Review again" cards first, then unseen, then known; shuffled within each group. */
+export function studyOrder(ids: readonly string[], status: Record<string, "known" | "review">, rng: () => number = Math.random): string[] {
+  const rank = (id: string) => (status[id] === "review" ? 0 : status[id] === "known" ? 2 : 1);
+  return [0, 1, 2].flatMap((r) => shuffle(ids.filter((id) => rank(id) === r), rng));
+}

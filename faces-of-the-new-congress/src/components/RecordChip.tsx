@@ -6,9 +6,13 @@ export default function RecordChip({ person, withDate = false }: { person: Perso
   if (person.record_status === "synthetic-demo") {
     return <span className="chip chip-demo">Synthetic demo · not a real person</span>;
   }
-  return (
-    <span className="chip chip-verified">
-      {withDate && person.verified_on ? `Verified ${formatDate(person.verified_on)}` : "Verified record"}
-    </span>
-  );
+  const date = withDate && person.verified_on ? formatDate(person.verified_on) : null;
+  if (person.record_status === "called") {
+    return (
+      <span className="chip chip-called" title="Race called by news organizations; results not yet certified">
+        {date ? `Race called · unofficial · checked ${date}` : "Unofficial · race called"}
+      </span>
+    );
+  }
+  return <span className="chip chip-verified">{date ? `Verified ${date}` : "Verified record"}</span>;
 }

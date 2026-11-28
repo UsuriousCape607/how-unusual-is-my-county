@@ -1,0 +1,919 @@
+{
+ "Barry Moore": {
+  "status": "chamber-switch",
+  "how": "wikipedia-id",
+  "bioguide": "M001212",
+  "served": "House 2021-2023; House 2023-2025; House 2025-2027",
+  "name_cands": 1
+ },
+ "Mary Peltola": {
+  "status": "returning-after-gap",
+  "how": "wikipedia-id",
+  "bioguide": "P000619",
+  "served": "House 2022-2023; House 2023-2025",
+  "name_cands": 1
+ },
+ "Juliana Stratton": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Josh Turek": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Adam Hamilton": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Andy Barr": {
+  "status": "chamber-switch",
+  "how": "wikipedia-id",
+  "bioguide": "B001282",
+  "served": "House 2013-2015; House 2015-2017; House 2017-2019; House 2019-2021; House 2021-2023; House 2023-2025; House 2025-2027",
+  "name_cands": 1
+ },
+ "Julia Letlow": {
+  "status": "chamber-switch",
+  "how": "wikipedia-id",
+  "bioguide": "L000595",
+  "served": "House 2021-2023; House 2023-2025; House 2025-2027",
+  "name_cands": 1
+ },
+ "Troy Jackson": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Abdul El-Sayed": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Peggy Flanagan": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Scott Colom": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Kurt Alme": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Chris Pappas": {
+  "status": "chamber-switch",
+  "how": "wikipedia-id",
+  "bioguide": "P000614",
+  "served": "House 2019-2021; House 2021-2023; House 2023-2025; House 2025-2027",
+  "name_cands": 1
+ },
+ "Roy Cooper": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Annie Andrews": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "James Talarico": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Harriet Hageman": {
+  "status": "chamber-switch",
+  "how": "wikipedia-id",
+  "bioguide": "H001096",
+  "served": "House 2023-2025; House 2025-2027",
+  "name_cands": 1
+ },
+ "Jerry Carl": {
+  "status": "returning-after-gap",
+  "how": "wikipedia-id",
+  "bioguide": "C001054",
+  "served": "House 2021-2023; House 2023-2025",
+  "name_cands": 1
+ },
+ "Amish Shah": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Mark Lamb": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "JoAnna Mendoza": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Mike McGuire": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Eric Jones": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Richard Pan": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Scott Wiener": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Randy Villegas": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jacqui Irwin": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Angela Gonzales-Torres": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Hilda Solis": {
+  "status": "returning-after-gap",
+  "how": "wikipedia-id",
+  "bioguide": "S001153",
+  "served": "House 2001-2003; House 2003-2005; House 2005-2007; House 2007-2009; House 2009-2009",
+  "name_cands": 1
+ },
+ "Marni von Wilpert": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Melat Kiros": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Eileen Laubacher": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jessica Killin": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Manny Rutinel": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Luke Bronin": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Austin Rogers": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Ryan Elijah": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Joe Strada": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Sydney Gruters": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jim Schwartzel": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Pia Dandiya": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Oliver Gilbert": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jim Kingston": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Houston Gaines": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "John Cowan": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jasmine Clark": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Donna Miller": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Patty Garc\u00eda": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "La Shawn Ford": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Melissa Bean": {
+  "status": "returning-after-gap",
+  "how": "wikipedia-id",
+  "bioguide": "B001253",
+  "served": "House 2005-2007; House 2007-2009; House 2009-2011",
+  "name_cands": 1
+ },
+ "Daniel Biss": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "J. D. Ford": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Christina Bohannan": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Lindsay James": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Sarah Trone Garriott": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Chris McGowan": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Ed Gallrein": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Zach Dembo": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Paul LePage": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Adrian Boafo": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Dan Koh": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Sean McCann": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "William Lawrence": {
+  "status": "returning-after-gap",
+  "how": "name",
+  "bioguide": "L000142",
+  "served": "House 1847-1849",
+  "name_cands": 3
+ },
+ "Christina Hines": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jeremy Moss": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Donavan McKinney": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jake Johnson": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Matt Little": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Fred Wellman": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Chris Stigall": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Sam Forstag": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Denise Powell": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Teresa Benitez-Thompson": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Stefany Shaheen": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Zack Mullock": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Rebecca Bennett": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Adam Hamawy": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Claire Valdez": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Brad Lander": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Micah Lasher": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Darializa Avila Chevalier": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Cait Conley": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Anthony Constantino": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Raymond Smith Jr.": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Chuck Hubbard": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Cyril Jefferson": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Richard Ojeda": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jamie Ager": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Paul Barringer": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "LaKesha Womack": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Brian Poindexter": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Kristina Knickerbocker": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Don Leonard": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Mark Tedford": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Bob Harvie": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Chris Rabb": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Bob Brooks": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Paige Cognetti": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Janelle Stelson": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Nancy Lacore": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Wes Climer": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Marty Jackley": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Victoria Broderick": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Charlie Hatcher": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Johnny Garrett": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Brent Taylor": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Steve Toth": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jessica Steinmann": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Leticia Gutierrez": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Chris Gober": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Bobby Pulido": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Tom Sell": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Mark Teixeira": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Trever Nehls": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Katy Padilla Stout": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Frederick Haynes III": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jace Yarbrough": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Colin Allred": {
+  "status": "returning-after-gap",
+  "how": "wikipedia-id",
+  "bioguide": "A000376",
+  "served": "House 2019-2021; House 2021-2023; House 2023-2025",
+  "name_cands": 1
+ },
+ "Johnny Garcia": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Jon Bonck": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Ben McAdams": {
+  "status": "returning-after-gap",
+  "how": "wikipedia-id",
+  "bioguide": "M001209",
+  "served": "House 2019-2021",
+  "name_cands": 1
+ },
+ "Shannon Taylor": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Elaine Luria": {
+  "status": "returning-after-gap",
+  "how": "wikipedia-id",
+  "bioguide": "L000591",
+  "served": "House 2019-2021; House 2021-2023",
+  "name_cands": 1
+ },
+ "Amanda McKinney": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Mitchell Berman": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Rebecca Cooke": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Michael Alfonso": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Chuck Gray": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Robert White": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Alicia Limtiaco": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ },
+ "Janelle Sarauw": {
+  "status": "first-time",
+  "how": null,
+  "bioguide": null,
+  "served": "",
+  "name_cands": 0
+ }
+}

@@ -10,6 +10,7 @@
     "test": "vitest run",
     "validate": "vite-node scripts/validate-roster.ts",
     "portraits:demo": "node scripts/make-demo-portraits.mjs",
+    "artifact": "node scripts/make-artifact-page.mjs",
     "test:e2e": "node tests/e2e/smoke.mjs"
   },
   "dependencies": {

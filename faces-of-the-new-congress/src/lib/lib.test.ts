@@ -1,11 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import type { Person } from "../types";
-import { applyFilters, NO_FILTERS, searchByName } from "./filters";
+import { applyFilters, inScope, NO_FILTERS, searchByName } from "./filters";
 import { clearProgress, loadStatus, loadStudied, progressKey, saveStatus, saveStudied } from "./progress";
 import { buildQuiz, isCorrect, scoreQuiz } from "./quiz";
 import { parseHash, toHash } from "./route";
-import { seededRng, shuffle } from "./shuffle";
+import { seededRng, shuffle, studyOrder } from "./shuffle";
 import { HOUSE_SEATS, ordinal, seatLabel } from "./states";
 import { DeckError, isUsablePortraitPath, validateDeck } from "./validate";
 
@@ -101,10 +101,35 @@ describe("roster validation", () => {
     expect(isUsablePortraitPath("http://example.com/a.jpg")).toBe(false);
   });
 
+  it("accepts race-called records only when the deck allows them", () => {
+    expect(reasonsFor([verified({ record_status: "called" })], "test-person-a")).toMatch(/not accepted/);
+    const d = real([verified({ record_status: "called" })], { accept_record_statuses: ["verified", "called"] });
+    expect(d.people.map((p) => p.record_status)).toEqual(["called"]);
+    expect(() => real([], { accept_record_statuses: ["synthetic-demo"] })).toThrow(DeckError);
+  });
+
+  it("names people held back only for a missing portrait, and no one else", () => {
+    const d = real([
+      verified({ portrait_url: null, portrait_credit: null, portrait_use_rights: null, portrait_missing_reason: "permission pending on Commons" }),
+      verified({ id: "test-b", full_name: "Test Person B", chamber: "Assembly", portrait_url: null }),
+    ]);
+    expect(d.heldBack[0].person).toEqual({ full_name: "Test Person A", seat: "U.S. House · Ohio's 7th District", party: undefined, chamber: "House" });
+    expect(d.heldBack[0].reasons.join()).toMatch(/permission pending/);
+    expect(d.heldBack[1].person).toBeUndefined();
+  });
+
+  it("checks crop positions and sources for seat notes", () => {
+    expect(real([verified({ portrait_position: "50% 20%" })]).people[0].portrait_position).toBe("50% 20%");
+    expect(reasonsFor([verified({ portrait_position: "top; color: red" })], "test-person-a")).toMatch(/portrait_position/);
+    expect(reasonsFor([verified({ seat_note: "Open seat" })], "test-person-a")).toMatch(/no source for: seat_note/);
+  });
+
   it("validates the shipped roster files", () => {
     const roster = validateDeck(JSON.parse(readFileSync("public/data/roster.json", "utf8")), "real", TODAY);
     expect(roster.meta.congress).toBe(120);
-    expect(roster.heldBack).toEqual([]);
+    expect(roster.heldBack.every((h) => h.person)).toBe(true); // only "no usable portrait" holds
+    expect(roster.people.every((p) => p.record_status === "called" || p.record_status === "verified")).toBe(true);
+    expect(roster.people.every((p) => p.sources.some((s) => s.supports.includes("election") && s.url))).toBe(true);
     const demo = validateDeck(JSON.parse(readFileSync("public/data/demo-roster.json", "utf8")), "demo", TODAY);
     expect(demo.people.length).toBeGreaterThanOrEqual(4);
     expect(demo.heldBack).toEqual([]);
@@ -145,6 +170,16 @@ describe("quiz", () => {
     expect(positions.size).toBe(4);
   });
 
+  it("prefers wrong options from the same chamber", () => {
+    for (let seed = 1; seed <= 20; seed++) {
+      for (const q of buildQuiz(deck, deck, 10, seededRng(seed)).questions) {
+        const chamber = deck.find((p) => p.id === q.personId)!.chamber;
+        const same = q.choiceIds.filter((id) => deck.find((p) => p.id === id)!.chamber === chamber).length;
+        expect(same).toBe(chamber === "House" ? 4 : 2); // 4 House people; only 2 senators, so topped up from the House
+      }
+    }
+  });
+
   it("caps the length and draws wrong options from the whole deck", () => {
     expect(buildQuiz(deck, deck, 3, seededRng(1)).questions).toHaveLength(3);
     const small = buildQuiz(deck.slice(0, 2), deck, 10, seededRng(2));
@@ -169,6 +204,13 @@ describe("quiz", () => {
     ]);
     expect(score).toEqual({ correct: 1, answered: 2, skipped: 1, missedIds: [q1.personId] });
     expect(q2).toBeDefined();
+  });
+
+  it("study order puts Review again first and known cards last", () => {
+    const order = studyOrder(["a", "b", "c", "d", "e"], { d: "review", a: "known", e: "review" }, seededRng(5));
+    expect(order.slice(0, 2).sort()).toEqual(["d", "e"]);
+    expect(order.slice(2, 4).sort()).toEqual(["b", "c"]);
+    expect(order[4]).toBe("a");
   });
 
   it("shuffle keeps every item", () => {
@@ -219,6 +261,14 @@ describe("filters, search, seats and routes", () => {
     expect(applyFilters(ppl, { ...NO_FILTERS, state: "TX", party: "P2" }, {}).map((p) => p.id)).toEqual(["b"]);
   });
 
+  it("leaves chamber-switchers out unless included", () => {
+    const ppl = [person("a"), { ...person("b", "Senate"), entry_status: "chamber-switch" as const }];
+    expect(inScope(ppl, NO_FILTERS).map((p) => p.id)).toEqual(["a"]);
+    expect(inScope(ppl, { includeSwitch: true }).map((p) => p.id)).toEqual(["a", "b"]);
+    expect(applyFilters(ppl, { ...NO_FILTERS, view: "Senate" }, {})).toEqual([]);
+    expect(applyFilters(ppl, { ...NO_FILTERS, view: "Senate", includeSwitch: true }, {}).map((p) => p.id)).toEqual(["b"]);
+  });
+
   it("searches names by word prefix, ignoring accents and case", () => {
     const ppl = [{ ...person("x"), full_name: "Lucía Brennan-Osei" }, { ...person("y"), full_name: "Ansel Gutiérrez-Moore" }];
     expect(searchByName(ppl, "lucia").map((p) => p.id)).toEqual(["x"]);
@@ -243,7 +293,12 @@ describe("filters, search, seats and routes", () => {
     expect(parseHash("#/demo/quiz")).toEqual({ deck: "demo", view: "quiz" });
     expect(parseHash("#/congress/study")).toEqual({ deck: "real", view: "study" });
     expect(parseHash("#/nonsense")).toEqual({ deck: "real", view: "home" });
-    expect(toHash({ deck: "demo", view: "home" })).toBe("#/demo");
-    expect(toHash({ deck: "real", view: "study" })).toBe("#/congress/study");
+    expect(toHash({ deck: "demo", view: "home" })).toBe("#demo");
+    expect(toHash({ deck: "real", view: "study" })).toBe("#congress-study");
+    expect(parseHash("#demo-quiz")).toEqual({ deck: "demo", view: "quiz" });
+    expect(parseHash("#congress-browse")).toEqual({ deck: "real", view: "browse" });
+    expect(parseHash("#about")).toEqual({ deck: "real", view: "home" });
+    expect(parseHash("#/congress/browse")).toEqual({ deck: "real", view: "browse" });
+    expect(parseHash("#/demo/credits")).toEqual({ deck: "demo", view: "credits" });
   });
 });
